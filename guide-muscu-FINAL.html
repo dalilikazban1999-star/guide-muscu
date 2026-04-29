@@ -1,0 +1,1511 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guide Muscu · Dalil · Stadium Molenbeek</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+:root{
+  --acc:#6366f1; --acc-l:#eef2ff; --acc-b:#c7d2fe;
+  --grn:#059669; --grn-l:#ecfdf5; --grn-b:#a7f3d0;
+  --amb:#d97706; --amb-l:#fffbeb; --amb-b:#fde68a;
+  --blu:#2563eb; --blu-l:#eff6ff; --blu-b:#bfdbfe;
+  --red:#dc2626; --red-l:#fef2f2; --red-b:#fecaca;
+  --pur:#7c3aed; --pur-l:#f5f3ff; --pur-b:#ddd6fe;
+  --tel:#0d9488; --tel-l:#f0fdfa; --tel-b:#99f6e4;
+  --slt:#64748b;
+  --txt:#111827; --tx2:#374151; --mut:#9ca3af;
+  --bdr:#e8ecf0; --bg:#f4f6f9; --wht:#ffffff;
+  --W:680px;
+  --r:12px;
+}
+body{background:var(--bg);color:var(--tx2);font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.6;min-height:100vh;}
+
+/* ═══ HERO ═══ */
+.hero{background:linear-gradient(150deg,#f5f3ff,#ede9fe,#e0e7ff);border-bottom:1px solid var(--acc-b);padding:36px 16px 28px;text-align:center;}
+.hero-inner{max-width:var(--W);margin:0 auto;}
+.hero-badge{display:inline-block;background:rgba(99,102,241,0.1);border:1px solid rgba(99,102,241,0.25);color:var(--acc);font-size:10px;font-weight:700;letter-spacing:3px;text-transform:uppercase;padding:5px 14px;border-radius:20px;margin-bottom:12px;}
+.hero h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(34px,8vw,60px);letter-spacing:5px;color:#312e81;line-height:1;}
+.hero-sub{font-size:11px;letter-spacing:3px;color:var(--mut);margin-top:8px;text-transform:uppercase;}
+.hero-sub strong{color:var(--acc);font-weight:700;}
+.hero-goals{display:flex;justify-content:center;gap:8px;margin-top:14px;flex-wrap:wrap;}
+.hero-goal{background:transparent;border:1px solid #d1d5db;color:#6b7280;font-size:12px;font-weight:500;padding:5px 13px;border-radius:20px;}
+.hero-stats{display:flex;justify-content:center;gap:32px;margin-top:16px;padding-top:14px;border-top:1px solid rgba(99,102,241,0.15);}
+.hs-num{font-family:'Bebas Neue',sans-serif;font-size:28px;color:var(--acc);line-height:1;}
+.hs-lbl{font-size:10px;color:var(--mut);letter-spacing:2px;text-transform:uppercase;margin-top:2px;}
+
+/* ═══ NAV ═══ */
+.nav-bar{background:var(--wht);border-bottom:1px solid var(--bdr);box-shadow:0 1px 8px rgba(0,0,0,0.06);position:sticky;top:0;z-index:100;}
+.nav-wrap{max-width:var(--W);margin:0 auto;display:flex;overflow-x:auto;scrollbar-width:none;}
+.nav-wrap::-webkit-scrollbar{display:none;}
+.ntab{flex-shrink:0;height:48px;padding:0 14px;display:flex;align-items:center;gap:5px;font-size:12px;font-weight:600;color:var(--mut);cursor:pointer;border-bottom:2px solid transparent;transition:all .18s;white-space:nowrap;user-select:none;}
+.ntab:hover{color:var(--acc);}
+.ntab.on{color:var(--acc);border-bottom-color:var(--acc);}
+
+/* ═══ SECTIONS ═══ */
+.sec{display:none;max-width:var(--W);margin:0 auto;padding:22px 16px 60px;}
+.sec.on{display:block;}
+.pg-title{font-family:'Bebas Neue',sans-serif;font-size:24px;letter-spacing:3px;color:var(--acc);margin-bottom:3px;}
+.pg-sub{font-size:13px;color:var(--mut);margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid var(--bdr);}
+
+/* ═══ LABELS ═══ */
+.sl{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin:20px 0 10px;display:flex;align-items:center;gap:8px;}
+.sl::after{content:'';flex:1;height:1px;background:var(--bdr);}
+.sl.ca{color:var(--acc);}  .sl.cg{color:var(--grn);}  .sl.cb{color:var(--blu);}
+.sl.cp{color:var(--pur);}  .sl.cr{color:var(--red);}  .sl.cs{color:var(--slt);}
+.sl.cm{color:var(--amb);}
+
+/* ═══ CARDS ═══ */
+.card{background:var(--wht);border:1px solid var(--bdr);border-radius:var(--r);padding:16px;margin-bottom:12px;box-shadow:0 1px 4px rgba(0,0,0,0.04);}
+.card.la{border-left:4px solid var(--acc);}  .card.lg{border-left:4px solid var(--grn);}
+.card.lb{border-left:4px solid var(--blu);}  .card.lm{border-left:4px solid var(--amb);}
+.card.lr{border-left:4px solid var(--red);}  .card.lp{border-left:4px solid var(--pur);}
+.card.lt{border-left:4px solid var(--tel);}  .card.ls{border-left:4px solid var(--slt);}
+
+/* ═══ TIPS ═══ */
+.tip{border-radius:8px;padding:9px 12px;margin-top:8px;font-size:12.5px;line-height:1.5;}
+.ti{background:var(--blu-l);border-left:3px solid var(--blu);color:#1e40af;}
+.tw{background:var(--amb-l);border-left:3px solid var(--amb);color:#92400e;}
+.tok{background:var(--grn-l);border-left:3px solid var(--grn);color:#065f46;}
+.trd{background:var(--red-l);border-left:3px solid var(--red);color:#991b1b;}
+.tp{background:var(--pur-l);border-left:3px solid var(--pur);color:#4c1d95;}
+
+/* ═══ TIME ROWS ═══ */
+.tr{display:flex;align-items:flex-start;gap:12px;margin-bottom:9px;}
+.tl{font-family:'Bebas Neue',sans-serif;font-size:17px;letter-spacing:1px;color:var(--acc);min-width:52px;padding-top:12px;flex-shrink:0;}
+.tc{flex:1;background:var(--wht);border:1px solid var(--bdr);border-radius:10px;padding:11px 13px;}
+.tc.blue{border-left:3px solid var(--blu);}   .tc.orng{border-left:3px solid var(--acc);}
+.tc.gold{border-left:3px solid var(--amb);}   .tc.grn{border-left:3px solid var(--grn);}
+.tc.red{border-left:3px solid var(--red);}    .tc.slt{border-left:3px solid var(--slt);}
+.tc.tel{border-left:3px solid var(--tel);}
+.th{display:flex;align-items:center;gap:6px;margin-bottom:3px;}
+.ti2{font-size:15px;} .tt{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--txt);}
+.tb{font-size:13px;color:var(--tx2);}  .tb strong{color:var(--txt);font-weight:600;}
+
+/* ═══ DAY HEADER ═══ */
+.dh{border-radius:var(--r);padding:14px 16px;margin-bottom:14px;display:flex;align-items:center;gap:12px;}
+.dh .di{font-size:32px;} .dh .dt{font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:3px;color:#fff;line-height:1.1;} .dh .ds{font-size:11px;color:rgba(255,255,255,0.7);margin-top:3px;}
+.hdr-train{background:linear-gradient(135deg,#312e81,#4f46e5);}
+.hdr-dos{background:linear-gradient(135deg,#1e3a8a,#2563eb);}
+.hdr-epau{background:linear-gradient(135deg,#065f46,#059669);}
+.hdr-jamb{background:linear-gradient(135deg,#4c1d95,#7c3aed);}
+.hdr-recu{background:linear-gradient(135deg,#92400e,#d97706);}
+.hdr-pisc{background:linear-gradient(135deg,#134e4a,#0d9488);}
+.hdr-rest{background:linear-gradient(135deg,#334155,#64748b);}
+
+/* ═══ DAY SELECTOR ═══ */
+.day-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-bottom:16px;}
+.db{background:var(--wht);border:1.5px solid var(--bdr);border-radius:10px;padding:8px 3px;text-align:center;cursor:pointer;transition:all .18s;user-select:none;}
+.db:hover{border-color:var(--acc);}
+.db.on{background:linear-gradient(135deg,#6366f1,#4f46e5);border-color:var(--acc);color:#fff;}
+.db .de{font-size:14px;display:block;margin-bottom:2px;}
+.db .dl{font-size:9px;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;display:block;}
+.db .dk{font-size:8px;display:block;margin-top:1px;opacity:0.65;}
+.dc{display:none;} .dc.on{display:block;}
+
+/* ═══ JOUR SELECTOR ═══ */
+.jg{display:flex;gap:8px;margin-bottom:16px;}
+.jb{flex:1;background:var(--wht);border:2px solid var(--bdr);border-radius:var(--r);padding:12px 8px;text-align:center;cursor:pointer;transition:all .18s;user-select:none;}
+.jb .ji{font-size:20px;display:block;margin-bottom:4px;} .jb .jl{font-size:11px;font-weight:700;display:block;}
+.jb.on.t{background:var(--acc);border-color:var(--acc);color:#fff;}
+.jb.on.r{background:var(--amb);border-color:var(--amb);color:#fff;}
+.jb.on.s{background:var(--slt);border-color:var(--slt);color:#fff;}
+.jc{display:none;} .jc.on{display:block;}
+
+/* ═══ EXO SELECTOR ═══ */
+.eg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px;}
+.eb{background:var(--wht);border:2px solid var(--bdr);border-radius:var(--r);padding:12px 10px;text-align:center;cursor:pointer;transition:all .18s;user-select:none;}
+.eb:hover{border-color:var(--acc);}
+.eb.on{border-color:var(--acc);background:var(--acc-l);}
+.eb .ei{font-size:20px;display:block;margin-bottom:5px;}
+.eb .ed{font-family:'Bebas Neue',sans-serif;font-size:14px;letter-spacing:2px;color:var(--txt);display:block;}
+.eb .em{font-size:11px;color:var(--mut);display:block;margin-top:2px;}
+.ec{display:none;} .ec.on{display:block;}
+
+/* ═══ EXO CARDS ═══ */
+.xcard{background:var(--wht);border:1px solid var(--bdr);border-radius:var(--r);overflow:hidden;margin-bottom:12px;box-shadow:0 2px 8px rgba(0,0,0,0.05);}
+.xhd{padding:12px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;}
+.xhd.ha{background:linear-gradient(135deg,#eef2ff,#e0e7ff);border-bottom:1px solid var(--acc-b);}
+.xhd.hb{background:linear-gradient(135deg,#eff6ff,#dbeafe);border-bottom:1px solid var(--blu-b);}
+.xhd.hg{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border-bottom:1px solid var(--grn-b);}
+.xhd.hp{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border-bottom:1px solid var(--pur-b);}
+.xnum{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:2px;}
+.ha .xnum{color:var(--acc);} .hb .xnum{color:var(--blu);} .hg .xnum{color:var(--grn);} .hp .xnum{color:var(--pur);}
+.xname{font-size:14px;font-weight:700;color:var(--txt);}
+.xfr{font-size:11px;color:var(--mut);font-weight:400;display:block;margin-top:1px;}
+.xbdg{font-family:'Bebas Neue',sans-serif;font-size:18px;padding:5px 12px;border-radius:8px;flex-shrink:0;color:#fff;}
+.ba{background:var(--acc);} .bb{background:var(--blu);} .bg{background:var(--grn);} .bp{background:var(--pur);}
+.xbody{padding:12px 14px;}
+.xdesc{font-size:13px;color:var(--tx2);line-height:1.7;margin-bottom:10px;}
+.xgif{width:100%;border-radius:10px;max-height:220px;object-fit:cover;display:block;margin-bottom:10px;background:var(--bg);border:1px solid var(--bdr);}
+.breath{background:linear-gradient(135deg,var(--grn-l),#d1fae5);border:1px solid var(--grn-b);border-radius:10px;padding:11px 13px;margin-bottom:10px;}
+.breath-t{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--grn);margin-bottom:7px;}
+.breath-r{display:flex;gap:7px;}
+.bc{flex:1;border-radius:8px;padding:9px;text-align:center;}
+.bc.ex{background:var(--grn);color:#fff;} .bc.in{background:var(--wht);border:1px solid var(--grn-b);color:#065f46;}
+.bc .ba2{font-size:18px;display:block;margin-bottom:3px;} .bc .bl{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1px;display:block;} .bc .bw{font-size:10px;display:block;margin-top:2px;opacity:0.85;}
+.mg2{display:grid;grid-template-columns:1fr 1fr;gap:7px;}
+.mb2{border-radius:8px;padding:9px 11px;}
+.mb2.mg3{background:var(--grn-l);border:1px solid var(--grn-b);}
+.mb2.mb3{background:var(--blu-l);border:1px solid var(--blu-b);}
+.ml2{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:3px;}
+.mg3 .ml2{color:var(--grn);} .mb3 .ml2{color:var(--blu);}
+.mv{font-size:13px;font-weight:700;color:var(--txt);}
+
+/* ═══ MOIS ═══ */
+.msel{display:flex;gap:8px;margin-bottom:16px;}
+.mbtn{flex:1;background:var(--wht);border:2px solid var(--bdr);border-radius:var(--r);padding:12px 8px;text-align:center;cursor:pointer;transition:all .18s;user-select:none;}
+.mbtn .mn{font-family:'Bebas Neue',sans-serif;font-size:28px;line-height:1;display:block;color:var(--mut);}
+.mbtn .ml{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;display:block;margin-top:3px;color:var(--mut);}
+.mbtn .mw{font-size:9px;color:#d1d5db;display:block;margin-top:2px;}
+.mbtn.on1{border-color:var(--acc);background:var(--acc-l);} .mbtn.on1 .mn,.mbtn.on1 .ml{color:var(--acc);}
+.mbtn.on2{border-color:var(--blu);background:var(--blu-l);} .mbtn.on2 .mn,.mbtn.on2 .ml{color:var(--blu);}
+.mbtn.on3{border-color:var(--pur);background:var(--pur-l);} .mbtn.on3 .mn,.mbtn.on3 .ml{color:var(--pur);}
+.mc{display:none;} .mc.on{display:block;}
+.mhdr{border-radius:var(--r);padding:16px;margin-bottom:14px;display:flex;align-items:center;gap:14px;}
+.mhdr.h1{background:linear-gradient(135deg,#eef2ff,#e0e7ff);border:1px solid var(--acc-b);}
+.mhdr.h2{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:1px solid var(--blu-b);}
+.mhdr.h3{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:1px solid var(--pur-b);}
+.mhdr-num{font-family:'Bebas Neue',sans-serif;font-size:48px;line-height:1;flex-shrink:0;}
+.h1 .mhdr-num{color:var(--acc);} .h2 .mhdr-num{color:var(--blu);} .h3 .mhdr-num{color:var(--pur);}
+.mhdr-title{font-size:15px;font-weight:700;display:block;}
+.h1 .mhdr-title{color:#312e81;} .h2 .mhdr-title{color:#1e3a8a;} .h3 .mhdr-title{color:#4c1d95;}
+.mhdr-sub{font-size:11px;color:var(--mut);display:block;margin-top:3px;}
+.pr{background:var(--bg);border:1px solid var(--bdr);border-radius:10px;padding:11px 13px;margin-bottom:7px;display:flex;align-items:center;justify-content:space-between;gap:12px;}
+.pn{font-size:13px;font-weight:600;color:var(--txt);} .pd{font-size:11px;color:var(--mut);margin-top:2px;}
+.pbdg{font-size:12px;font-weight:700;padding:4px 10px;border-radius:6px;white-space:nowrap;flex-shrink:0;}
+.pb1{background:var(--acc-l);color:var(--acc);border:1px solid var(--acc-b);}
+.pb2{background:var(--blu-l);color:var(--blu);border:1px solid var(--blu-b);}
+.pb3{background:var(--pur-l);color:var(--pur);border:1px solid var(--pur-b);}
+.or{border-radius:10px;padding:11px 13px;margin-bottom:7px;display:flex;align-items:flex-start;gap:10px;border:1px solid;}
+.or.o1{background:var(--acc-l);border-color:var(--acc-b);} .or.o2{background:var(--blu-l);border-color:var(--blu-b);} .or.o3{background:var(--pur-l);border-color:var(--pur-b);}
+.oi{font-size:18px;flex-shrink:0;margin-top:2px;}
+.ot{font-size:13px;} .ot strong{display:block;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:2px;}
+.or.o1 .ot{color:#3730a3;} .or.o1 .ot strong{color:var(--acc);}
+.or.o2 .ot{color:#1e3a8a;} .or.o2 .ot strong{color:var(--blu);}
+.or.o3 .ot{color:#4c1d95;} .or.o3 .ot strong{color:var(--pur);}
+.jb3{border-radius:8px;padding:9px 11px;border-left:3px solid;}
+.jb3.jlun{background:#eef2ff;border-color:var(--acc);}
+.jb3.jmar{background:#eff6ff;border-color:var(--blu);}
+.jb3.jmer{background:#fff7ed;border-color:var(--amb);}
+.jb3.jjeu{background:var(--grn-l);border-color:var(--grn);}
+.jb3.jven{background:var(--pur-l);border-color:var(--pur);}
+.jb3.jsam{background:var(--tel-l);border-color:var(--tel);}
+.jb3.jdim{background:#f8fafc;border-color:#cbd5e1;}
+.jb3-day{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:2px;display:block;}
+.jlun .jb3-day{color:var(--acc);} .jmar .jb3-day{color:var(--blu);} .jmer .jb3-day{color:var(--amb);}
+.jjeu .jb3-day{color:var(--grn);} .jven .jb3-day{color:var(--pur);} .jsam .jb3-day{color:var(--tel);} .jdim .jb3-day{color:#94a3b8;}
+.jb3-muscles{font-size:12px;font-weight:600;color:var(--txt);display:block;}
+.jb3-detail{font-size:11px;color:var(--mut);display:block;margin-top:2px;line-height:1.4;}
+
+/* ═══ TIMER ═══ */
+.tw2{background:var(--wht);border:1px solid var(--bdr);border-radius:var(--r);padding:20px 16px;text-align:center;margin-bottom:14px;}
+.tnum{font-family:'Bebas Neue',sans-serif;font-size:68px;letter-spacing:4px;color:var(--acc);line-height:1;transition:color .3s;}
+.tnum.go{color:var(--grn);} .tnum.done{color:var(--red);}
+.tlbl{font-size:12px;color:var(--mut);margin-top:5px;letter-spacing:1px;text-transform:uppercase;}
+.tbar-w{height:5px;background:var(--bdr);border-radius:3px;margin:14px 0;overflow:hidden;}
+.tbar{height:100%;background:linear-gradient(90deg,var(--acc),#818cf8);border-radius:3px;transition:width .1s linear,background .3s;}
+.tbtns{display:flex;gap:10px;justify-content:center;margin-bottom:12px;}
+.tbtn{border:none;border-radius:10px;padding:11px 22px;font-size:14px;font-weight:700;cursor:pointer;transition:all .18s;font-family:'DM Sans',sans-serif;}
+.tbtn.s{background:linear-gradient(135deg,var(--acc),#4f46e5);color:#fff;}
+.tbtn.r{background:var(--bg);color:var(--slt);border:1px solid var(--bdr);}
+.tpre{display:flex;gap:8px;justify-content:center;}
+.tp2{background:var(--bg);border:1px solid var(--bdr);border-radius:8px;padding:5px 13px;font-size:12px;font-weight:600;color:var(--slt);cursor:pointer;transition:all .18s;}
+.tp2:hover{border-color:var(--acc);color:var(--acc);}
+
+/* ═══ DICO ═══ */
+.drow{display:flex;align-items:center;border-radius:8px;overflow:hidden;margin-bottom:5px;}
+.dterm{padding:9px 12px;min-width:115px;flex-shrink:0;font-size:12px;font-weight:700;color:#fff;}
+.ddef{padding:9px 12px;font-size:13px;color:var(--tx2);background:var(--bg);flex:1;}
+
+/* ═══ ALIMENTS ═══ */
+.alim{background:var(--wht);border:1px solid var(--bdr);border-radius:var(--r);overflow:hidden;margin-bottom:9px;box-shadow:0 1px 4px rgba(0,0,0,0.04);}
+.alim-hdr{display:flex;align-items:center;gap:11px;padding:11px 13px;cursor:pointer;user-select:none;}
+.alim-img{width:52px;height:52px;object-fit:cover;border-radius:8px;flex-shrink:0;background:var(--bg);border:1px solid var(--bdr);}
+.alim-nom{font-size:14px;font-weight:700;color:var(--txt);}
+.alim-role{font-size:11px;color:var(--acc);font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-top:2px;}
+.alim-chevron{margin-left:auto;color:var(--mut);font-size:13px;transition:transform .2s;flex-shrink:0;}
+.alim.ouvert .alim-chevron{transform:rotate(180deg);}
+.alim-detail{display:none;padding:0 13px 13px;border-top:1px solid #f3f4f6;}
+.alim.ouvert .alim-detail{display:block;}
+.alim-grande-img{width:100%;height:160px;object-fit:cover;border-radius:10px;margin:10px 0 11px;border:1px solid var(--bdr);}
+.alim-ligne{font-size:13px;color:var(--tx2);padding:5px 0;border-bottom:1px solid #f8f9fb;}
+.alim-ligne:last-child{border:none;}
+
+/* ═══ COURSES ═══ */
+.crs{background:var(--wht);border:1px solid var(--bdr);border-radius:var(--r);overflow:hidden;margin-bottom:10px;box-shadow:0 1px 4px rgba(0,0,0,0.04);}
+.crs-top{display:flex;gap:11px;align-items:center;padding:11px 13px;}
+.crs-img{width:56px;height:56px;object-fit:contain;border-radius:8px;flex-shrink:0;background:var(--bg);border:1px solid var(--bdr);padding:4px;}
+.crs-nom{font-size:14px;font-weight:700;color:var(--txt);}
+.crs-qte{font-size:11px;color:var(--acc);font-weight:600;margin-top:2px;}
+.crs-prix{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:0 11px 11px;}
+.cp2{border-radius:8px;padding:7px 5px;text-align:center;}
+.cp2.moins{background:var(--grn-l);border:1px solid var(--grn-b);}
+.cp2.moyen{background:var(--bg);border:1px solid var(--bdr);}
+.cp2.cher{background:var(--red-l);border:1px solid var(--red-b);}
+.cp2 .shop{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:1px;display:block;margin-bottom:2px;}
+.moins .shop{color:var(--grn);} .moyen .shop{color:var(--slt);} .cher .shop{color:var(--red);}
+.cp2 .montant{font-size:14px;font-weight:800;display:block;}
+.moins .montant{color:var(--grn);} .moyen .montant{color:var(--tx2);} .cher .montant{color:var(--red);}
+.cp2 .unite{font-size:9px;color:var(--mut);display:block;margin-top:1px;}
+.crs-lien{display:inline-flex;align-items:center;gap:5px;background:var(--acc);color:#fff;font-size:11px;font-weight:700;padding:5px 12px;border-radius:6px;text-decoration:none;margin:0 11px 11px;}
+
+/* ═══ SUPPL BOX ═══ */
+.suppl-box{background:var(--wht);border:1px solid var(--bdr);border-radius:var(--r);padding:14px;margin-bottom:10px;}
+.suppl-title{font-size:13px;font-weight:700;color:var(--txt);margin-bottom:10px;display:flex;align-items:center;gap:8px;}
+.suppl-row{display:flex;align-items:flex-start;gap:10px;background:var(--bg);border-radius:8px;padding:10px 11px;margin-bottom:7px;}
+.suppl-row:last-child{margin-bottom:0;}
+.suppl-icon{font-size:20px;flex-shrink:0;}
+.suppl-content .sct{font-size:13px;font-weight:700;color:var(--txt);display:block;margin-bottom:3px;}
+.suppl-content .scd{font-size:12px;color:var(--tx2);line-height:1.5;}
+
+/* ═══ NEVER BOX ═══ */
+.nbox{background:var(--red-l);border:1px solid var(--red-b);border-radius:var(--r);padding:14px;margin-top:14px;}
+.ntit{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--red);margin-bottom:7px;}
+.nlist{font-size:13px;color:#b91c1c;line-height:1.9;}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">Programme Personnel · 3 Mois</div>
+    <h1>GUIDE MUSCU</h1>
+    <div class="hero-sub"><strong>Dalil</strong> · 1m85 · Prise de masse · <strong>Stadium Molenbeek</strong></div>
+    <div class="hero-goals">
+      <span class="hero-goal">🎯 Épaules larges</span>
+      <span class="hero-goal">💪 Gros bras</span>
+      <span class="hero-goal">🔥 Beau ventre</span>
+    </div>
+    <div class="hero-stats">
+      <div><div class="hs-num">4</div><div class="hs-lbl">Séances/sem</div></div>
+      <div><div class="hs-num">12</div><div class="hs-lbl">Semaines</div></div>
+      <div><div class="hs-num">3</div><div class="hs-lbl">Mois</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<div class="nav-bar">
+  <div class="nav-wrap">
+    <div class="ntab on" onclick="show('accueil',this)">🏠 Accueil</div>
+    <div class="ntab" onclick="show('journee',this)">⏰ Ma Journée</div>
+    <div class="ntab" onclick="show('semaine',this)">📆 Ma Semaine</div>
+    <div class="ntab" onclick="show('exercices',this)">🏋️ Exercices</div>
+    <div class="ntab" onclick="show('timer',this)">⏱️ Chrono</div>
+    <div class="ntab" onclick="show('progression',this)">📈 3 Mois</div>
+    <div class="ntab" onclick="show('nutrition',this)">🍽️ Nutrition</div>
+    <div class="ntab" onclick="show('courses',this)">🛒 Courses</div>
+  </div>
+</div>
+
+<!-- ════════════════ ACCUEIL ════════════════ -->
+<div id="accueil" class="sec on">
+  <div class="pg-title">BIENVENUE DALIL 👋</div>
+  <div class="pg-sub">Tout ce qu'il faut savoir avant de commencer</div>
+
+  <!-- PROGRAMME -->
+  <div class="sl ca">📋 Ton programme en résumé</div>
+  <div class="card la">
+    <div style="display:grid;gap:8px;">
+      <div style="display:flex;gap:10px;align-items:flex-start;background:var(--acc-l);border-radius:8px;padding:10px 12px;"><span style="font-size:18px;flex-shrink:0;">💪</span><div><strong>Lun · Mar · Jeu · Ven — Musculation</strong><br><span style="font-size:12px;color:var(--mut);">4 séances au Stadium Molenbeek · 20h · 60–70 min</span></div></div>
+      <div style="display:flex;gap:10px;align-items:flex-start;background:var(--acc-l);border-radius:8px;padding:10px 12px;"><span style="font-size:18px;flex-shrink:0;">🔥</span><div><strong>Mercredi — Récupération active</strong><br><span style="font-size:12px;color:var(--mut);">Sauna → Hammam → Piscine · Stadium Molenbeek</span></div></div>
+      <div style="display:flex;gap:10px;align-items:flex-start;background:var(--acc-l);border-radius:8px;padding:10px 12px;"><span style="font-size:18px;flex-shrink:0;">🏊</span><div><strong>Samedi — Piscine + Jacuzzi</strong><br><span style="font-size:12px;color:var(--mut);">Cardio doux · récupération complète</span></div></div>
+      <div style="display:flex;gap:10px;align-items:flex-start;background:var(--acc-l);border-radius:8px;padding:10px 12px;"><span style="font-size:18px;flex-shrink:0;">😴</span><div><strong>Dimanche — Repos complet</strong><br><span style="font-size:12px;color:var(--mut);">Le muscle pousse pendant le repos — ce jour est aussi important que les séances</span></div></div>
+    </div>
+  </div>
+
+  <!-- 3 RÈGLES -->
+  <div class="sl cr">🚨 3 règles absolues — ne les oublie jamais</div>
+  <div class="card lr">
+    <div style="display:grid;gap:9px;">
+      <div style="display:flex;gap:12px;align-items:flex-start;background:var(--red-l);border-radius:8px;padding:12px;">
+        <span style="font-size:22px;flex-shrink:0;">🥤</span>
+        <div><strong style="color:var(--red);">Shaker Whey dans les 30 min après la séance</strong><br><span style="font-size:12px;color:#991b1b;">30g Prozis Whey + 300ml lait + 1 banane. C'est LE moment où le muscle se reconstruit. Ne rate JAMAIS ça.</span></div>
+      </div>
+      <div style="display:flex;gap:12px;align-items:flex-start;background:var(--red-l);border-radius:8px;padding:12px;">
+        <span style="font-size:22px;flex-shrink:0;">🌙</span>
+        <div><strong style="color:var(--red);">200g fromage blanc avant de dormir</strong><br><span style="font-size:12px;color:#991b1b;">Direct dans le pot. Protéines lentes qui nourrissent tes muscles toute la nuit.</span></div>
+      </div>
+      <div style="display:flex;gap:12px;align-items:flex-start;background:var(--red-l);border-radius:8px;padding:12px;">
+        <span style="font-size:22px;flex-shrink:0;">😴</span>
+        <div><strong style="color:var(--red);">Dimanche = repos total sans exception</strong><br><span style="font-size:12px;color:#991b1b;">Le muscle pousse pendant le repos, pas pendant l'effort.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUPPLÉMENTS -->
+  <div class="sl ca">💊 Tes 2 suppléments — Whey + Créatine</div>
+  <div class="suppl-box">
+    <div class="suppl-title">🥤 Whey Prozis — jours de séance uniquement (Lun · Mar · Jeu · Ven)</div>
+    <div class="suppl-row">
+      <span class="suppl-icon">📏</span>
+      <div class="suppl-content"><span class="sct">Recette</span><span class="scd">30g poudre Whey + 300ml lait + 1 banane · dans le shaker</span></div>
+    </div>
+    <div class="suppl-row">
+      <span class="suppl-icon">⏱️</span>
+      <div class="suppl-content"><span class="sct">Quand</span><span class="scd">Dans les 30 min après la séance uniquement — c'est la fenêtre d'or</span></div>
+    </div>
+    <div class="suppl-row">
+      <span class="suppl-icon">❌</span>
+      <div class="suppl-content"><span class="sct">Jamais</span><span class="scd">Pas avant · pas pendant · APRÈS seulement</span></div>
+    </div>
+  </div>
+
+  <div class="suppl-box">
+    <div class="suppl-title">💧 Créatine Prozis — TOUS les jours sans exception (7j/7)</div>
+    <div class="suppl-row">
+      <span class="suppl-icon">💪</span>
+      <div class="suppl-content"><span class="sct">Jours de séance — Lun · Mar · Jeu · Ven</span><span class="scd">5g dans ta bouteille Cristaline 50cl · après la séance · en même temps que ton shaker Whey</span></div>
+    </div>
+    <div class="suppl-row">
+      <span class="suppl-icon">😴</span>
+      <div class="suppl-content"><span class="sct">Jours sans séance — Mer · Sam · Dim</span><span class="scd">5g dans ta bouteille Cristaline 50cl · le matin au réveil</span></div>
+    </div>
+    <div class="suppl-row">
+      <span class="suppl-icon">💡</span>
+      <div class="suppl-content"><span class="sct">Pourquoi</span><span class="scd">Donne plus d'énergie à tes muscles · tu soulèves plus lourd · tu fais 1–2 reps de plus par série · 100% sain, pas du dopage</span></div>
+    </div>
+    <div class="tip ti" style="margin-top:4px;">⚠️ Whey = avec le lait · Créatine = avec l'eau (Cristaline) · deux boissons séparées</div>
+  </div>
+
+  <!-- RESPIRATION -->
+  <div class="sl cg">🫁 Respiration — règle sur tous les exercices</div>
+  <div class="card lg">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px;">
+      <div style="background:var(--grn);color:#fff;border-radius:10px;padding:13px;text-align:center;">
+        <div style="font-size:24px;margin-bottom:5px;">😤</div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:3px;">SOUFFLE</div>
+        <div style="font-size:12px;opacity:0.9;">Quand tu <strong>pousses ou tires</strong></div>
+      </div>
+      <div style="background:var(--grn-l);border:1px solid var(--grn-b);border-radius:10px;padding:13px;text-align:center;">
+        <div style="font-size:24px;margin-bottom:5px;">😮</div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--grn);margin-bottom:3px;">INSPIRE</div>
+        <div style="font-size:12px;color:#065f46;">Quand tu <strong>reviens</strong> au départ</div>
+      </div>
+    </div>
+    <div class="tip tw">⚠️ Ne bloque JAMAIS ta respiration — surtout avec des poids lourds. Si tu te sens étourdi = tu bloques.</div>
+  </div>
+
+  <!-- POSTURE -->
+  <div class="sl ca">🧍 Tes épaules tombent — causes et correction</div>
+  <div class="card la">
+    <div style="font-size:13px;color:var(--tx2);margin-bottom:12px;">Les épaules qui tombent vers l'avant c'est très courant quand on ne fait pas de sport. Deux causes principales :</div>
+    <div style="display:grid;gap:8px;margin-bottom:12px;">
+      <div style="display:flex;gap:10px;align-items:flex-start;background:var(--acc-l);border-radius:8px;padding:10px 12px;"><span style="font-size:18px;flex-shrink:0;">😮</span><div><strong style="color:var(--acc);">Muscles du dos faibles</strong><br><span style="font-size:12px;color:var(--tx2);">Le dos ne peut plus maintenir les épaules en arrière. Tu te voûtes sans t'en rendre compte.</span></div></div>
+      <div style="display:flex;gap:10px;align-items:flex-start;background:var(--acc-l);border-radius:8px;padding:10px 12px;"><span style="font-size:18px;flex-shrink:0;">💪</span><div><strong style="color:var(--acc);">Pectoraux trop tendus</strong><br><span style="font-size:12px;color:var(--tx2);">Des pecs contractés naturellement tirent les épaules vers l'avant.</span></div></div>
+    </div>
+    <div style="font-size:12px;font-weight:700;color:var(--acc);text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;">✅ Ce que ton programme corrige</div>
+    <div style="display:grid;gap:6px;margin-bottom:12px;font-size:12px;">
+      <div style="display:flex;gap:8px;align-items:center;background:var(--bg);border-radius:8px;padding:8px 11px;"><span>🏋️</span><div><strong>Mardi — Tirage poulie + Rowing</strong> · renforce les muscles qui maintiennent les épaules droites</div></div>
+      <div style="display:flex;gap:8px;align-items:center;background:var(--bg);border-radius:8px;padding:8px 11px;"><span>🎯</span><div><strong>Jeudi — Oiseau</strong> · travaille la partie arrière de l'épaule qui la remet en place</div></div>
+      <div style="display:flex;gap:8px;align-items:center;background:var(--bg);border-radius:8px;padding:8px 11px;"><span>🔥</span><div><strong>Mercredi — Étirements</strong> · détend les pecs qui tirent les épaules vers l'avant</div></div>
+    </div>
+    <div style="background:var(--grn-l);border:1px solid var(--grn-b);border-radius:10px;padding:13px;">
+      <div style="font-size:12px;font-weight:700;color:var(--grn);text-transform:uppercase;letter-spacing:1px;margin-bottom:7px;">💡 À faire partout · tout le temps · dès maintenant</div>
+      <div style="font-size:13px;color:#374151;">Chaque fois que tu y penses — au bureau, dans le métro, chez toi :<br><br><strong>→ Contracte tes omoplates vers l'arrière et vers le bas</strong> comme si tu voulais les coller ensemble. Tiens 5 secondes. Relâche. Répète 10 fois.<br><br>En 4 semaines avec le programme, tes épaules vont naturellement rester droites.</div>
+    </div>
+  </div>
+
+  <!-- DICO -->
+  <div class="sl cb">🇬🇧 Mots anglais → Français</div>
+  <div class="card">
+    <div class="drow"><div class="dterm" style="background:#4f46e5;">SQUAT</div><div class="ddef">= <strong>S'accroupir</strong> · Descendre comme pour s'asseoir sur une chaise</div></div>
+    <div class="drow"><div class="dterm" style="background:#2563eb;">CURL</div><div class="ddef">= <strong>Lever / fléchir</strong> · Plier le bras pour monter un poids vers soi</div></div>
+    <div class="drow"><div class="dterm" style="background:#7c3aed;">PUSHDOWN</div><div class="ddef">= <strong>Pousser vers le bas</strong> · Pousser une corde de câble vers le sol</div></div>
+    <div class="drow"><div class="dterm" style="background:#059669;">ROWING</div><div class="ddef">= <strong>Tirer vers soi</strong> · Comme le rameur, tirer le poids vers le ventre</div></div>
+    <div class="drow"><div class="dterm" style="background:#d97706;">DIPS</div><div class="ddef">= <strong>Descendre entre 2 barres</strong> · Descendre et repousser avec les bras</div></div>
+    <div class="drow"><div class="dterm" style="background:#dc2626;">4 × 8</div><div class="ddef">= <strong>4 séries de 8 mouvements</strong> · Repos 90 sec entre chaque série</div></div>
+    <div class="drow"><div class="dterm" style="background:#1e3a8a;">PECS</div><div class="ddef">= <strong>Pectoraux</strong> · Les muscles de la poitrine</div></div>
+    <div class="drow"><div class="dterm" style="background:#7c3aed;">BICEPS</div><div class="ddef">= <strong>Avant du bras</strong> · Le muscle qui fait la bosse</div></div>
+    <div class="drow"><div class="dterm" style="background:#059669;">TRICEPS</div><div class="ddef">= <strong>Arrière du bras</strong> · Le muscle qui donne la largeur du bras</div></div>
+  </div>
+</div>
+
+<!-- ════════════════ MA JOURNÉE ════════════════ -->
+<div id="journee" class="sec">
+  <div class="pg-title">MA JOURNÉE</div>
+  <div class="pg-sub">Sélectionne ton type de journée</div>
+
+  <div class="jg">
+    <div class="jb on t" onclick="showJour('jt',this,'t')"><span class="ji">💪</span><span class="jl">Entraînement</span></div>
+    <div class="jb r" onclick="showJour('jr',this,'r')"><span class="ji">🔥</span><span class="jl">Récupération</span></div>
+    <div class="jb s" onclick="showJour('js',this,'s')"><span class="ji">😴</span><span class="jl">Repos</span></div>
+  </div>
+
+  <!-- ENTRAÎNEMENT -->
+  <div id="jt" class="jc on">
+    <div class="tip ti" style="margin-bottom:14px;">💪 Lundi · Mardi · Jeudi · Vendredi — séance à 20h au Stadium Molenbeek</div>
+    <div class="tr"><div class="tl">7H30</div><div class="tc blue"><div class="th"><span class="ti2">💧</span><span class="tt">Réveil</span></div><div class="tb"><strong>500ml d'eau</strong> — avant tout<div class="tok tip">💧 <strong>Créatine :</strong> 5g dans ta bouteille Cristaline 50cl ce matin ? NON — tu la prends ce soir après la séance</div></div></div></div>
+    <div class="tr"><div class="tl">8H00</div><div class="tc orng"><div class="th"><span class="ti2">🍳</span><span class="tt">Petit-déjeuner</span></div><div class="tb"><strong>4 œufs</strong> · <strong>80g flocons d'avoine</strong> dans lait froid · <strong>1 banane</strong> · Lipton<div class="tip ti">💡 Flocons : verse lait froid, attends 5 min, mange. Zéro cuisson.</div></div></div></div>
+    <div class="tr"><div class="tl">9H00</div><div class="tc slt"><div class="th"><span class="ti2">💼</span><span class="tt">Travail</span></div><div class="tb">Eau en continu · <strong>1,5L avant midi</strong></div></div></div>
+    <div class="tr"><div class="tl">10H30</div><div class="tc gold"><div class="th"><span class="ti2">🥣</span><span class="tt">Collation bureau</span></div><div class="tb"><strong>1 yaourt grec nature</strong> + <strong>1 poignée amandes</strong></div></div></div>
+    <div class="tr"><div class="tl">12H30</div><div class="tc orng"><div class="th"><span class="ti2">🍚</span><span class="tt">Déjeuner</span></div><div class="tb"><strong>200g riz</strong> + <strong>200g poulet ou thon</strong> + légumes + huile d'olive<div class="tip ti">💡 Cuis le soir d'avant · tupperware · micro-ondes bureau</div></div></div></div>
+    <div class="tr"><div class="tl">16H00</div><div class="tc gold"><div class="th"><span class="ti2">🍌</span><span class="tt">Avant salle</span></div><div class="tb"><strong>1 banane</strong> uniquement<div class="tip tw">⚠️ Pas plus — mal au ventre garanti pendant la séance</div></div></div></div>
+    <div class="tr"><div class="tl">19H30</div><div class="tc slt"><div class="th"><span class="ti2">🚌</span><span class="tt">Départ Stadium Molenbeek</span></div><div class="tb">Sac : serviette · gourde · shaker vide + dose Whey · bouteille Cristaline + dose Créatine</div></div></div>
+    <div class="tr"><div class="tl">20H00</div><div class="tc orng"><div class="th"><span class="ti2">💪</span><span class="tt">Séance muscu</span></div><div class="tb">Selon le jour · Eau uniquement pendant la séance · 60–70 min max<div class="tip ti">🫁 Souffle quand tu forces · Inspire quand tu relâches</div></div></div></div>
+    <div class="tr"><div class="tl">21H15</div><div class="tc red"><div class="th"><span class="ti2">🥤</span><span class="tt">APRÈS SÉANCE — OBLIGATOIRE</span></div><div class="tb">
+      <div style="display:grid;gap:6px;margin-top:4px;">
+        <div style="background:var(--blu-l);border-radius:8px;padding:8px 10px;border:1px solid var(--blu-b);">🥤 <strong>Shaker Whey :</strong> 30g Prozis + 300ml lait + 1 banane</div>
+        <div style="background:var(--grn-l);border-radius:8px;padding:8px 10px;border:1px solid var(--grn-b);">💧 <strong>Créatine :</strong> 5g dans ta bouteille Cristaline 50cl · tu bois les deux en même temps</div>
+        <div style="font-size:11px;color:var(--mut);">⏱️ Les deux dans les 30 min après la séance</div>
+      </div>
+      <div class="tip trd" style="margin-top:8px;">🎯 Ne rate JAMAIS ça — c'est le moment le plus important du programme.</div>
+    </div></div></div>
+    <div class="tr"><div class="tl">22H00</div><div class="tc gold"><div class="th"><span class="ti2">🥩</span><span class="tt">Dîner</span></div><div class="tb"><strong>200g riz ou patate douce</strong> + <strong>200g poulet ou saumon</strong> + légumes<div class="tip ti">🍠 Patate douce : dés + huile d'olive + sel · poêle 20 min</div></div></div></div>
+    <div class="tr"><div class="tl">23H30</div><div class="tc blue"><div class="th"><span class="ti2">🌙</span><span class="tt">Avant dodo</span></div><div class="tb"><strong>200g fromage blanc</strong> · direct dans le pot<div class="tip ti">💡 Protéines lentes = nourrit tes muscles toute la nuit</div></div></div></div>
+  </div>
+
+  <!-- RÉCUPÉRATION -->
+  <div id="jr" class="jc">
+    <div class="tip tw" style="margin-bottom:14px;">🔥 Mercredi — Récupération active au Stadium. Zéro musculation.</div>
+    <div class="tr"><div class="tl">7H30</div><div class="tc blue"><div class="th"><span class="ti2">💧</span><span class="tt">Réveil</span></div><div class="tb"><strong>500ml d'eau</strong><div class="tip tok">💧 <strong>Créatine :</strong> 5g dans ta bouteille Cristaline 50cl maintenant — pas de séance ce soir</div></div></div></div>
+    <div class="tr"><div class="tl">8H00</div><div class="tc orng"><div class="th"><span class="ti2">🍳</span><span class="tt">Petit-déjeuner</span></div><div class="tb"><strong>4 œufs</strong> · <strong>80g flocons d'avoine</strong> · <strong>1 banane</strong></div></div></div>
+    <div class="tr"><div class="tl">10H30</div><div class="tc gold"><div class="th"><span class="ti2">🥣</span><span class="tt">Collation</span></div><div class="tb"><strong>1 yaourt grec</strong> + <strong>1 poignée amandes</strong></div></div></div>
+    <div class="tr"><div class="tl">12H30</div><div class="tc orng"><div class="th"><span class="ti2">🍚</span><span class="tt">Déjeuner</span></div><div class="tb"><strong>200g riz</strong> + <strong>200g poulet ou thon</strong> + légumes</div></div></div>
+    <div class="tr"><div class="tl">19H00</div><div class="tc gold" style="background:var(--amb-l);border-left-color:var(--amb);"><div class="th"><span class="ti2">🏟️</span><span class="tt">Stadium — Récupération active</span></div><div class="tb">
+      <div class="tip tw">🧖 <strong>Sauna</strong> · 15–20 min · Élimine les toxines · Dilate les vaisseaux</div>
+      <div class="tip tw">💨 <strong>Hammam</strong> · 15 min · Détend les muscles en profondeur</div>
+      <div class="tip tw">🏊 <strong>Piscine</strong> (optionnel) · 20 min nage douce</div>
+      <div class="tip tw">🧘 <strong>Étirements</strong> · 15 min · 30 sec par position</div>
+    </div></div></div>
+    <div class="tr"><div class="tl">22H00</div><div class="tc gold"><div class="th"><span class="ti2">🥩</span><span class="tt">Dîner</span></div><div class="tb"><strong>200g riz ou patate douce</strong> + <strong>200g poulet ou saumon</strong> + légumes</div></div></div>
+    <div class="tr"><div class="tl">23H30</div><div class="tc blue"><div class="th"><span class="ti2">🌙</span><span class="tt">Avant dodo</span></div><div class="tb"><strong>200g fromage blanc</strong></div></div></div>
+  </div>
+
+  <!-- REPOS -->
+  <div id="js" class="jc">
+    <div class="tip tok" style="margin-bottom:14px;">😴 Samedi (piscine) ou Dimanche (repos complet) — le muscle grossit aujourd'hui.</div>
+    <div class="tr"><div class="tl">7H30</div><div class="tc blue"><div class="th"><span class="ti2">💧</span><span class="tt">Réveil</span></div><div class="tb"><strong>500ml d'eau</strong><div class="tip tok">💧 <strong>Créatine :</strong> 5g dans ta bouteille Cristaline 50cl maintenant — tous les jours sans exception</div></div></div></div>
+    <div class="tr"><div class="tl">8H30</div><div class="tc orng"><div class="th"><span class="ti2">🍳</span><span class="tt">Petit-déjeuner</span></div><div class="tb"><strong>4 œufs</strong> · <strong>80g flocons d'avoine</strong> · <strong>1 banane</strong></div></div></div>
+    <div class="tr"><div class="tl">11H00</div><div class="tc gold"><div class="th"><span class="ti2">🥣</span><span class="tt">Collation</span></div><div class="tb"><strong>1 yaourt grec</strong> + <strong>1 poignée amandes</strong></div></div></div>
+    <div class="tr"><div class="tl">13H30</div><div class="tc orng"><div class="th"><span class="ti2">🍚</span><span class="tt">Déjeuner</span></div><div class="tb"><strong>200g riz</strong> + <strong>200g poulet ou saumon</strong> + légumes</div></div></div>
+    <div class="tr"><div class="tl">17H00</div><div class="tc gold"><div class="th"><span class="ti2">🍌</span><span class="tt">Collation</span></div><div class="tb"><strong>1 banane</strong> + <strong>1 yaourt grec</strong></div></div></div>
+    <div class="tr"><div class="tl">20H00</div><div class="tc gold"><div class="th"><span class="ti2">🥩</span><span class="tt">Dîner</span></div><div class="tb"><strong>200g riz</strong> + <strong>200g poulet ou saumon</strong> + légumes</div></div></div>
+    <div class="tr"><div class="tl">22H30</div><div class="tc blue"><div class="th"><span class="ti2">🌙</span><span class="tt">Avant dodo</span></div><div class="tb"><strong>200g fromage blanc</strong> · Dors bien — ton corps reconstruit cette nuit</div></div></div>
+  </div>
+</div>
+
+<!-- ════════════════ MA SEMAINE ════════════════ -->
+<div id="semaine" class="sec">
+  <div class="pg-title">MA SEMAINE</div>
+  <div class="pg-sub">Clique sur un jour pour voir son planning</div>
+
+  <div class="day-grid">
+    <div class="db on" onclick="showDay('wl',this)"><span class="de">💪</span><span class="dl">LUN</span><span class="dk">Muscu</span></div>
+    <div class="db" onclick="showDay('wm',this)"><span class="de">🏋️</span><span class="dl">MAR</span><span class="dk">Muscu</span></div>
+    <div class="db" onclick="showDay('wme',this)"><span class="de">🔥</span><span class="dl">MER</span><span class="dk">Récup</span></div>
+    <div class="db" onclick="showDay('wj',this)"><span class="de">🎯</span><span class="dl">JEU</span><span class="dk">Muscu</span></div>
+    <div class="db" onclick="showDay('wv',this)"><span class="de">🦵</span><span class="dl">VEN</span><span class="dk">Muscu</span></div>
+    <div class="db" onclick="showDay('ws',this)"><span class="de">🏊</span><span class="dl">SAM</span><span class="dk">Piscine</span></div>
+    <div class="db" onclick="showDay('wd',this)"><span class="de">😴</span><span class="dl">DIM</span><span class="dk">Repos</span></div>
+  </div>
+
+  <!-- LUNDI -->
+  <div id="wl" class="dc on">
+    <div class="dh hdr-train"><div class="di">💪</div><div><div class="dt">LUNDI — PECS + TRICEPS</div><div class="ds">Musculation · Stadium Molenbeek · 20h00</div></div></div>
+    <div class="tr"><div class="tl">7H30</div><div class="tc blue"><div class="th"><span class="ti2">💧</span><span class="tt">Réveil</span></div><div class="tb"><strong>500ml d'eau</strong></div></div></div>
+    <div class="tr"><div class="tl">8H00</div><div class="tc orng"><div class="th"><span class="ti2">🍳</span><span class="tt">Petit-déjeuner</span></div><div class="tb"><strong>4 œufs</strong> · <strong>80g flocons d'avoine</strong> lait froid · <strong>1 banane</strong></div></div></div>
+    <div class="tr"><div class="tl">10H30</div><div class="tc gold"><div class="th"><span class="ti2">🥣</span><span class="tt">Collation</span></div><div class="tb"><strong>1 yaourt grec</strong> + <strong>1 poignée amandes</strong></div></div></div>
+    <div class="tr"><div class="tl">12H30</div><div class="tc orng"><div class="th"><span class="ti2">🍚</span><span class="tt">Déjeuner</span></div><div class="tb"><strong>200g riz</strong> + <strong>200g poulet ou thon</strong> + légumes + huile d'olive</div></div></div>
+    <div class="tr"><div class="tl">16H00</div><div class="tc gold"><div class="th"><span class="ti2">🍌</span><span class="tt">Avant salle</span></div><div class="tb"><strong>1 banane</strong> uniquement</div></div></div>
+    <div class="tr"><div class="tl">20H00</div><div class="tc orng"><div class="th"><span class="ti2">💪</span><span class="tt">Séance — Pecs + Triceps</span></div><div class="tb">Développé couché · Développé incliné · Écarté · Pushdown câble · Extension triceps<div class="tip ti">⏱️ 60–70 min max</div></div></div></div>
+    <div class="tr"><div class="tl">21H15</div><div class="tc red"><div class="th"><span class="ti2">🥤</span><span class="tt">APRÈS SÉANCE</span></div><div class="tb">
+      <div style="display:grid;gap:5px;margin-top:3px;">
+        <div style="background:var(--blu-l);border-radius:7px;padding:7px 10px;border:1px solid var(--blu-b);font-size:13px;">🥤 <strong>Whey :</strong> 30g Prozis + 300ml lait + 1 banane</div>
+        <div style="background:var(--grn-l);border-radius:7px;padding:7px 10px;border:1px solid var(--grn-b);font-size:13px;">💧 <strong>Créatine :</strong> 5g dans bouteille Cristaline 50cl</div>
+      </div>
+      <div class="tip trd" style="margin-top:6px;">🎯 Les deux dans les 30 min — ne rate JAMAIS</div>
+    </div></div></div>
+    <div class="tr"><div class="tl">22H00</div><div class="tc gold"><div class="th"><span class="ti2">🥩</span><span class="tt">Dîner</span></div><div class="tb"><strong>200g riz ou patate douce</strong> + <strong>200g poulet ou saumon</strong> + légumes</div></div></div>
+    <div class="tr"><div class="tl">23H30</div><div class="tc blue"><div class="th"><span class="ti2">🌙</span><span class="tt">Avant dodo</span></div><div class="tb"><strong>200g fromage blanc</strong></div></div></div>
+  </div>
+
+  <!-- MARDI -->
+  <div id="wm" class="dc">
+    <div class="dh hdr-dos"><div class="di">🏋️</div><div><div class="dt">MARDI — DOS + BICEPS</div><div class="ds">Musculation · Stadium Molenbeek · 20h00</div></div></div>
+    <div class="tr"><div class="tl">7H30</div><div class="tc blue"><div class="th"><span class="ti2">💧</span><span class="tt">Réveil</span></div><div class="tb"><strong>500ml d'eau</strong></div></div></div>
+    <div class="tr"><div class="tl">8H00</div><div class="tc orng"><div class="th"><span class="ti2">🍳</span><span class="tt">Petit-déjeuner</span></div><div class="tb"><strong>4 œufs</strong> · <strong>80g flocons d'avoine</strong> · <strong>1 banane</strong></div></div></div>
+    <div class="tr"><div class="tl">10H30</div><div class="tc gold"><div class="th"><span class="ti2">🥣</span><span class="tt">Collation</span></div><div class="tb"><strong>1 yaourt grec</strong> + <strong>1 poignée amandes</strong></div></div></div>
+    <div class="tr"><div class="tl">12H30</div><div class="tc orng"><div class="th"><span class="ti2">🍚</span><span class="tt">Déjeuner</span></div><div class="tb"><strong>200g riz</strong> + <strong>200g poulet ou thon</strong> + légumes</div></div></div>
+    <div class="tr"><div class="tl">16H00</div><div class="tc gold"><div class="th"><span class="ti2">🍌</span><span class="tt">Avant salle</span></div><div class="tb"><strong>1 banane</strong> uniquement</div></div></div>
+    <div class="tr"><div class="tl">20H00</div><div class="tc orng"><div class="th"><span class="ti2">🏋️</span><span class="tt">Séance — Dos + Biceps</span></div><div class="tb">Tirage poulie · Rowing (tirer vers soi) · Curl barre · Curl marteau<div class="tip ti">⏱️ 60–70 min max</div></div></div></div>
+    <div class="tr"><div class="tl">21H15</div><div class="tc red"><div class="th"><span class="ti2">🥤</span><span class="tt">APRÈS SÉANCE</span></div><div class="tb">
+      <div style="display:grid;gap:5px;margin-top:3px;">
+        <div style="background:var(--blu-l);border-radius:7px;padding:7px 10px;border:1px solid var(--blu-b);font-size:13px;">🥤 <strong>Whey :</strong> 30g Prozis + 300ml lait + 1 banane</div>
+        <div style="background:var(--grn-l);border-radius:7px;padding:7px 10px;border:1px solid var(--grn-b);font-size:13px;">💧 <strong>Créatine :</strong> 5g dans bouteille Cristaline 50cl</div>
+      </div>
+      <div class="tip trd" style="margin-top:6px;">🎯 Les deux dans les 30 min — ne rate JAMAIS</div>
+    </div></div></div>
+    <div class="tr"><div class="tl">22H00</div><div class="tc gold"><div class="th"><span class="ti2">🥩</span><span class="tt">Dîner</span></div><div class="tb"><strong>200g riz ou patate douce</strong> + <strong>200g poulet ou saumon</strong> + légumes</div></div></div>
+    <div class="tr"><div class="tl">23H30</div><div class="tc blue"><div class="th"><span class="ti2">🌙</span><span class="tt">Avant dodo</span></div><div class="tb"><strong>200g fromage blanc</strong></div></div></div>
+  </div>
+
+  <!-- MERCREDI -->
+  <div id="wme" class="dc">
+    <div class="dh hdr-recu"><div class="di">🔥</div><div><div class="dt">MERCREDI — RÉCUPÉRATION</div><div class="ds">Sauna + Hammam + Piscine · Zéro musculation</div></div></div>
+    <div class="tr"><div class="tl">7H30</div><div class="tc blue"><div class="th"><span class="ti2">💧</span><span class="tt">Réveil</span></div><div class="tb"><strong>500ml d'eau</strong><div class="tip tok">💧 <strong>Créatine :</strong> 5g dans ta bouteille Cristaline 50cl maintenant</div></div></div></div>
+    <div class="tr"><div class="tl">8H00</div><div class="tc orng"><div class="th"><span class="ti2">🍳</span><span class="tt">Petit-déjeuner</span></div><div class="tb"><strong>4 œufs</strong> · <strong>80g flocons d'avoine</strong> · <strong>1 banane</strong></div></div></div>
+    <div class="tr"><div class="tl">10H30</div><div class="tc gold"><div class="th"><span class="ti2">🥣</span><span class="tt">Collation</span></div><div class="tb"><strong>1 yaourt grec</strong> + <strong>1 poignée amandes</strong></div></div></div>
+    <div class="tr"><div class="tl">12H30</div><div class="tc orng"><div class="th"><span class="ti2">🍚</span><span class="tt">Déjeuner</span></div><div class="tb"><strong>200g riz</strong> + <strong>200g poulet ou thon</strong> + légumes</div></div></div>
+    <div class="tr"><div class="tl">19H00</div><div class="tc gold" style="background:var(--amb-l);border-left-color:var(--amb);"><div class="th"><span class="ti2">🏟️</span><span class="tt">Stadium — Récup active</span></div><div class="tb">
+      <div class="tip tw">🧖 <strong>Sauna</strong> · 15–20 min</div>
+      <div class="tip tw">💨 <strong>Hammam</strong> · 15 min</div>
+      <div class="tip tw">🏊 <strong>Piscine</strong> (optionnel) · 20 min nage douce</div>
+      <div class="tip tw">🧘 <strong>Étirements</strong> · 15 min · 30 sec par position</div>
+    </div></div></div>
+    <div class="tr"><div class="tl">22H00</div><div class="tc gold"><div class="th"><span class="ti2">🥩</span><span class="tt">Dîner</span></div><div class="tb"><strong>200g riz ou patate douce</strong> + <strong>200g poulet ou saumon</strong> + légumes</div></div></div>
+    <div class="tr"><div class="tl">23H30</div><div class="tc blue"><div class="th"><span class="ti2">🌙</span><span class="tt">Avant dodo</span></div><div class="tb"><strong>200g fromage blanc</strong></div></div></div>
+  </div>
+
+  <!-- JEUDI -->
+  <div id="wj" class="dc">
+    <div class="dh hdr-epau"><div class="di">🎯</div><div><div class="dt">JEUDI — ÉPAULES + AVANT-BRAS</div><div class="ds">Ta priorité visuelle · Stadium Molenbeek · 20h00</div></div></div>
+    <div class="tr"><div class="tl">7H30</div><div class="tc blue"><div class="th"><span class="ti2">💧</span><span class="tt">Réveil</span></div><div class="tb"><strong>500ml d'eau</strong></div></div></div>
+    <div class="tr"><div class="tl">8H00</div><div class="tc orng"><div class="th"><span class="ti2">🍳</span><span class="tt">Petit-déjeuner</span></div><div class="tb"><strong>4 œufs</strong> · <strong>80g flocons d'avoine</strong> · <strong>1 banane</strong></div></div></div>
+    <div class="tr"><div class="tl">10H30</div><div class="tc gold"><div class="th"><span class="ti2">🥣</span><span class="tt">Collation</span></div><div class="tb"><strong>1 yaourt grec</strong> + <strong>1 poignée amandes</strong></div></div></div>
+    <div class="tr"><div class="tl">12H30</div><div class="tc orng"><div class="th"><span class="ti2">🍚</span><span class="tt">Déjeuner</span></div><div class="tb"><strong>200g riz</strong> + <strong>200g poulet ou thon</strong> + légumes</div></div></div>
+    <div class="tr"><div class="tl">16H00</div><div class="tc gold"><div class="th"><span class="ti2">🍌</span><span class="tt">Avant salle</span></div><div class="tb"><strong>1 banane</strong> uniquement</div></div></div>
+    <div class="tr"><div class="tl">20H00</div><div class="tc orng"><div class="th"><span class="ti2">🎯</span><span class="tt">Séance — Épaules + Avant-bras</span></div><div class="tb">Développé militaire · Élévations latérales · Oiseau · Flexion poignets<div class="tip ti">⏱️ 60–70 min max</div></div></div></div>
+    <div class="tr"><div class="tl">21H15</div><div class="tc red"><div class="th"><span class="ti2">🥤</span><span class="tt">APRÈS SÉANCE</span></div><div class="tb">
+      <div style="display:grid;gap:5px;margin-top:3px;">
+        <div style="background:var(--blu-l);border-radius:7px;padding:7px 10px;border:1px solid var(--blu-b);font-size:13px;">🥤 <strong>Whey :</strong> 30g Prozis + 300ml lait + 1 banane</div>
+        <div style="background:var(--grn-l);border-radius:7px;padding:7px 10px;border:1px solid var(--grn-b);font-size:13px;">💧 <strong>Créatine :</strong> 5g dans bouteille Cristaline 50cl</div>
+      </div>
+      <div class="tip trd" style="margin-top:6px;">🎯 Les deux dans les 30 min — ne rate JAMAIS</div>
+    </div></div></div>
+    <div class="tr"><div class="tl">22H00</div><div class="tc gold"><div class="th"><span class="ti2">🥩</span><span class="tt">Dîner</span></div><div class="tb"><strong>200g riz ou patate douce</strong> + <strong>200g poulet ou saumon</strong> + légumes</div></div></div>
+    <div class="tr"><div class="tl">23H30</div><div class="tc blue"><div class="th"><span class="ti2">🌙</span><span class="tt">Avant dodo</span></div><div class="tb"><strong>200g fromage blanc</strong></div></div></div>
+  </div>
+
+  <!-- VENDREDI -->
+  <div id="wv" class="dc">
+    <div class="dh hdr-jamb"><div class="di">🦵</div><div><div class="dt">VENDREDI — JAMBES + ABDOS</div><div class="ds">Beau ventre + Fondation · Stadium · 20h00</div></div></div>
+    <div class="tr"><div class="tl">7H30</div><div class="tc blue"><div class="th"><span class="ti2">💧</span><span class="tt">Réveil</span></div><div class="tb"><strong>500ml d'eau</strong></div></div></div>
+    <div class="tr"><div class="tl">8H00</div><div class="tc orng"><div class="th"><span class="ti2">🍳</span><span class="tt">Petit-déjeuner</span></div><div class="tb"><strong>4 œufs</strong> · <strong>80g flocons d'avoine</strong> · <strong>1 banane</strong></div></div></div>
+    <div class="tr"><div class="tl">10H30</div><div class="tc gold"><div class="th"><span class="ti2">🥣</span><span class="tt">Collation</span></div><div class="tb"><strong>1 yaourt grec</strong> + <strong>1 poignée amandes</strong></div></div></div>
+    <div class="tr"><div class="tl">12H30</div><div class="tc orng"><div class="th"><span class="ti2">🍚</span><span class="tt">Déjeuner</span></div><div class="tb"><strong>200g riz</strong> + <strong>200g poulet ou thon</strong> + légumes</div></div></div>
+    <div class="tr"><div class="tl">16H00</div><div class="tc gold"><div class="th"><span class="ti2">🍌</span><span class="tt">Avant salle</span></div><div class="tb"><strong>1 banane</strong> uniquement</div></div></div>
+    <div class="tr"><div class="tl">20H00</div><div class="tc orng"><div class="th"><span class="ti2">🦵</span><span class="tt">Séance — Jambes + Abdos</span></div><div class="tb">Squat · Presse cuisses · Crunchs · Planche · Relevé de jambes<div class="tip ti">⏱️ 60–70 min max</div></div></div></div>
+    <div class="tr"><div class="tl">21H15</div><div class="tc red"><div class="th"><span class="ti2">🥤</span><span class="tt">APRÈS SÉANCE</span></div><div class="tb">
+      <div style="display:grid;gap:5px;margin-top:3px;">
+        <div style="background:var(--blu-l);border-radius:7px;padding:7px 10px;border:1px solid var(--blu-b);font-size:13px;">🥤 <strong>Whey :</strong> 30g Prozis + 300ml lait + 1 banane</div>
+        <div style="background:var(--grn-l);border-radius:7px;padding:7px 10px;border:1px solid var(--grn-b);font-size:13px;">💧 <strong>Créatine :</strong> 5g dans bouteille Cristaline 50cl</div>
+      </div>
+      <div class="tip trd" style="margin-top:6px;">🎯 Les deux dans les 30 min — ne rate JAMAIS</div>
+    </div></div></div>
+    <div class="tr"><div class="tl">22H00</div><div class="tc gold"><div class="th"><span class="ti2">🥩</span><span class="tt">Dîner</span></div><div class="tb"><strong>200g riz ou patate douce</strong> + <strong>200g poulet ou saumon</strong> + légumes</div></div></div>
+    <div class="tr"><div class="tl">23H30</div><div class="tc blue"><div class="th"><span class="ti2">🌙</span><span class="tt">Avant dodo</span></div><div class="tb"><strong>200g fromage blanc</strong></div></div></div>
+  </div>
+
+  <!-- SAMEDI -->
+  <div id="ws" class="dc">
+    <div class="dh hdr-pisc"><div class="di">🏊</div><div><div class="dt">SAMEDI — PISCINE + JACUZZI</div><div class="ds">Récupération · Cardio sans impact · Pas de Whey</div></div></div>
+    <div class="tr"><div class="tl">7H30</div><div class="tc blue"><div class="th"><span class="ti2">💧</span><span class="tt">Réveil</span></div><div class="tb"><strong>500ml d'eau</strong><div class="tip tok">💧 <strong>Créatine :</strong> 5g dans ta bouteille Cristaline 50cl maintenant · pas de séance = pas de Whey</div></div></div></div>
+    <div class="tr"><div class="tl">8H00</div><div class="tc orng"><div class="th"><span class="ti2">🍳</span><span class="tt">Petit-déjeuner</span></div><div class="tb"><strong>4 œufs</strong> · <strong>80g flocons d'avoine</strong> · <strong>1 banane</strong></div></div></div>
+    <div class="tr"><div class="tl">12H00</div><div class="tc orng"><div class="th"><span class="ti2">🍚</span><span class="tt">Déjeuner</span></div><div class="tb"><strong>200g riz</strong> + <strong>200g poulet ou saumon</strong> + légumes</div></div></div>
+    <div class="tr"><div class="tl">15H00</div><div class="tc tel"><div class="th"><span class="ti2">🏊</span><span class="tt">Piscine + Jacuzzi — Stadium</span></div><div class="tb">
+      <div class="tip tok">🏊 Nage libre · 30–40 min · Rythme modéré</div>
+      <div class="tip tok">💦 Jacuzzi · 15–20 min · Jets sur les muscles</div>
+    </div></div></div>
+    <div class="tr"><div class="tl">21H00</div><div class="tc gold"><div class="th"><span class="ti2">🥩</span><span class="tt">Dîner</span></div><div class="tb"><strong>200g riz</strong> + <strong>200g poulet ou saumon</strong> + légumes</div></div></div>
+    <div class="tr"><div class="tl">23H00</div><div class="tc blue"><div class="th"><span class="ti2">🌙</span><span class="tt">Avant dodo</span></div><div class="tb"><strong>200g fromage blanc</strong></div></div></div>
+  </div>
+
+  <!-- DIMANCHE -->
+  <div id="wd" class="dc">
+    <div class="dh hdr-rest"><div class="di">😴</div><div><div class="dt">DIMANCHE — REPOS COMPLET</div><div class="ds">Le muscle grossit aujourd'hui · Pas de salle · Pas de Whey</div></div></div>
+    <div class="tip tok" style="margin-bottom:14px;">✅ Max 30 min de marche. C'est pendant ce repos que tes muscles se reconstruisent et grossissent vraiment.</div>
+    <div class="tr"><div class="tl">8H30</div><div class="tc blue"><div class="th"><span class="ti2">💧</span><span class="tt">Réveil</span></div><div class="tb"><strong>500ml d'eau</strong><div class="tip tok">💧 <strong>Créatine :</strong> 5g dans ta bouteille Cristaline 50cl maintenant · tous les jours sans exception</div></div></div></div>
+    <div class="tr"><div class="tl">9H00</div><div class="tc orng"><div class="th"><span class="ti2">🍳</span><span class="tt">Petit-déjeuner</span></div><div class="tb"><strong>4 œufs</strong> · <strong>80g flocons d'avoine</strong> · <strong>1 banane</strong></div></div></div>
+    <div class="tr"><div class="tl">11H00</div><div class="tc gold"><div class="th"><span class="ti2">🥣</span><span class="tt">Collation</span></div><div class="tb"><strong>1 yaourt grec</strong> + <strong>1 poignée amandes</strong></div></div></div>
+    <div class="tr"><div class="tl">13H30</div><div class="tc orng"><div class="th"><span class="ti2">🍚</span><span class="tt">Déjeuner</span></div><div class="tb"><strong>200g riz</strong> + <strong>200g poulet ou saumon</strong> + légumes</div></div></div>
+    <div class="tr"><div class="tl">17H00</div><div class="tc gold"><div class="th"><span class="ti2">🍌</span><span class="tt">Collation</span></div><div class="tb"><strong>1 banane</strong> + <strong>1 yaourt grec</strong></div></div></div>
+    <div class="tr"><div class="tl">20H00</div><div class="tc gold"><div class="th"><span class="ti2">🥩</span><span class="tt">Dîner</span></div><div class="tb"><strong>200g riz</strong> + <strong>200g poulet ou saumon</strong> + légumes</div></div></div>
+    <div class="tr"><div class="tl">22H30</div><div class="tc blue"><div class="th"><span class="ti2">🌙</span><span class="tt">Avant dodo</span></div><div class="tb"><strong>200g fromage blanc</strong> · Dors bien — ton corps reconstruit cette nuit</div></div></div>
+  </div>
+</div>
+
+<!-- ════════════════ EXERCICES ════════════════ -->
+<div id="exercices" class="sec">
+  <div class="pg-title">MES EXERCICES</div>
+  <div class="pg-sub">Clique sur ton jour de séance</div>
+
+  <div class="tip tok" style="margin-bottom:14px;">🫁 <strong>Rappel :</strong> Souffle quand tu pousses ou tires · Inspire quand tu reviens · Ne bloque jamais</div>
+
+  <div class="eg">
+    <div class="eb on" onclick="showExo('el',this)"><span class="ei">💪</span><span class="ed">LUNDI</span><span class="em">Pecs + Triceps</span></div>
+    <div class="eb" onclick="showExo('em',this)"><span class="ei">🏋️</span><span class="ed">MARDI</span><span class="em">Dos + Biceps</span></div>
+    <div class="eb" onclick="showExo('ej',this)"><span class="ei">🎯</span><span class="ed">JEUDI</span><span class="em">Épaules + Avant-bras</span></div>
+    <div class="eb" onclick="showExo('ev',this)"><span class="ei">🦵</span><span class="ed">VENDREDI</span><span class="em">Jambes + Abdos</span></div>
+  </div>
+
+  <!-- LUNDI -->
+  <div id="el" class="ec on">
+    <div style="background:linear-gradient(135deg,#312e81,#4f46e5);border-radius:var(--r);padding:13px 16px;margin-bottom:14px;text-align:center;">
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:3px;color:#fff;">LUNDI — PECS + TRICEPS</div>
+      <div style="font-size:11px;color:rgba(255,255,255,0.7);margin-top:2px;">Poitrine + Arrière du bras · 60–70 min</div>
+    </div>
+    <div class="tip ti" style="margin-bottom:14px;">🌱 <strong>Si tu débutes :</strong> Commence avec des haltères légers (8–10kg), apprends le mouvement, sens les pecs travailler. Augmente seulement quand la technique est propre.</div>
+
+    <div class="xcard">
+      <div class="xhd ha"><div><div class="xnum">Exercice 1 — Poitrine</div><div class="xname">Développé couché haltères<span class="xfr">Allongé · pousses les haltères vers le plafond</span></div></div><div class="xbdg ba">4 × 8</div></div>
+      <div class="xbody">
+        <div class="xdesc">👉 Allongé sur le banc plat. Un haltère dans chaque main. Tu descends vers ta poitrine lentement (2–3 sec), puis tu repousses fort vers le haut.</div>
+        <img class="xgif" src="https://www.inspireusafoundation.org/wp-content/uploads/2021/11/dumbbell-bench-press.gif" alt="Développé couché" onerror="this.style.display='none'">
+        <div class="breath"><div class="breath-t">🫁 Respiration</div><div class="breath-r"><div class="bc ex"><span class="ba2">😤</span><span class="bl">SOUFFLE</span><span class="bw">En poussant vers le haut</span></div><div class="bc in"><span class="ba2">😮</span><span class="bl">INSPIRE</span><span class="bw">En descendant</span></div></div></div>
+        <div class="mg2"><div class="mb2 mg3"><div class="ml2">🏁 Poids départ</div><div class="mv">16–20 kg/côté</div></div><div class="mb2 mb3"><div class="ml2">📈 Augmenter</div><div class="mv">2 séances faciles → +2kg</div></div></div>
+      </div>
+    </div>
+
+    <div class="xcard">
+      <div class="xhd ha"><div><div class="xnum">Exercice 2 — Poitrine haute</div><div class="xname">Développé incliné haltères<span class="xfr">Banc penché à 45° · haut de la poitrine</span></div></div><div class="xbdg ba">3 × 10</div></div>
+      <div class="xbody">
+        <div class="xdesc">👉 Même mouvement que le développé couché mais le banc est incliné à 45°. Travaille le haut de la poitrine.</div>
+        <img class="xgif" src="https://www.inspireusafoundation.org/wp-content/uploads/2021/11/incline-dumbbell-press.gif" alt="Développé incliné" onerror="this.style.display='none'">
+        <div class="breath"><div class="breath-t">🫁 Respiration</div><div class="breath-r"><div class="bc ex"><span class="ba2">😤</span><span class="bl">SOUFFLE</span><span class="bw">En poussant</span></div><div class="bc in"><span class="ba2">😮</span><span class="bl">INSPIRE</span><span class="bw">En descendant</span></div></div></div>
+        <div class="mg2"><div class="mb2 mg3"><div class="ml2">🏁 Poids départ</div><div class="mv">12–16 kg/côté</div></div><div class="mb2 mb3"><div class="ml2">📈 Augmenter</div><div class="mv">2 séances faciles → +2kg</div></div></div>
+      </div>
+    </div>
+
+    <div class="xcard">
+      <div class="xhd ha"><div><div class="xnum">Exercice 3 — Étirement poitrine</div><div class="xname">Écarté haltères<span class="xfr">Tu ouvres les bras comme des ailes d'oiseau</span></div></div><div class="xbdg ba">3 × 12</div></div>
+      <div class="xbody">
+        <div class="xdesc">👉 Allongé sur le banc plat. Les bras s'ouvrent sur les côtés, puis tu les ramènes au-dessus de la poitrine. Prends léger et sens l'étirement.</div>
+        <img class="xgif" src="https://www.inspireusafoundation.org/wp-content/uploads/2022/03/dumbbell-fly.gif" alt="Écarté" onerror="this.style.display='none'">
+        <div class="breath"><div class="breath-t">🫁 Respiration</div><div class="breath-r"><div class="bc ex"><span class="ba2">😤</span><span class="bl">SOUFFLE</span><span class="bw">En ramenant les bras</span></div><div class="bc in"><span class="ba2">😮</span><span class="bl">INSPIRE</span><span class="bw">En ouvrant les bras</span></div></div></div>
+        <div class="mg2"><div class="mb2 mg3"><div class="ml2">🏁 Poids départ</div><div class="mv">8–12 kg/côté</div></div><div class="mb2 mb3"><div class="ml2">📈 Augmenter</div><div class="mv">2 séances faciles → +2kg</div></div></div>
+        <div class="tip tw">⚠️ Si tu sens une douleur dans l'épaule → tu prends trop lourd</div>
+      </div>
+    </div>
+
+    <div class="sl ca">Triceps = Arrière du bras</div>
+
+    <div class="xcard">
+      <div class="xhd ha"><div><div class="xnum">Exercice 4 — Triceps (câble)</div><div class="xname">Pushdown = Pousser vers le bas<span class="xfr">Machine câble en haut · tu pousses la corde vers le sol</span></div></div><div class="xbdg ba">3 × 12</div></div>
+      <div class="xbody">
+        <div class="xdesc">👉 Machine câble du haut. Tu attrapes la corde, coudes collés au corps, et tu pousses vers le bas jusqu'à ce que les bras soient tendus. Contracte fort en bas.</div>
+        <img class="xgif" src="https://www.inspireusafoundation.org/wp-content/uploads/2022/01/cable-tricep-pushdown.gif" alt="Pushdown" onerror="this.style.display='none'">
+        <div class="breath"><div class="breath-t">🫁 Respiration</div><div class="breath-r"><div class="bc ex"><span class="ba2">😤</span><span class="bl">SOUFFLE</span><span class="bw">En poussant vers le bas</span></div><div class="bc in"><span class="ba2">😮</span><span class="bl">INSPIRE</span><span class="bw">En remontant</span></div></div></div>
+        <div class="mg2"><div class="mb2 mg3"><div class="ml2">🏁 Poids départ</div><div class="mv">15–20 kg</div></div><div class="mb2 mb3"><div class="ml2">📈 Augmenter</div><div class="mv">2 séances faciles → +2,5kg</div></div></div>
+        <div class="tip tw">⚠️ Les coudes NE BOUGENT PAS — seulement l'avant-bras descend</div>
+      </div>
+    </div>
+
+    <div class="xcard">
+      <div class="xhd ha"><div><div class="xnum">Exercice 5 — Triceps (haltère)</div><div class="xname">Extension triceps derrière la tête<span class="xfr">Tu plies le bras derrière la tête puis repousses</span></div></div><div class="xbdg ba">3 × 10</div></div>
+      <div class="xbody">
+        <div class="xdesc">👉 Allongé sur le banc. Haltère à deux mains au-dessus de la tête. Tu plies les coudes pour descendre derrière la tête, puis tu repousses. Seuls les avant-bras bougent.</div>
+        <img class="xgif" src="https://www.inspireusafoundation.org/wp-content/uploads/2022/01/dumbbell-skull-crusher.gif" alt="Extension triceps" onerror="this.style.display='none'">
+        <div class="breath"><div class="breath-t">🫁 Respiration</div><div class="breath-r"><div class="bc ex"><span class="ba2">😤</span><span class="bl">SOUFFLE</span><span class="bw">En repoussant vers le haut</span></div><div class="bc in"><span class="ba2">😮</span><span class="bl">INSPIRE</span><span class="bw">En descendant</span></div></div></div>
+        <div class="mg2"><div class="mb2 mg3"><div class="ml2">🏁 Poids départ</div><div class="mv">10–14 kg</div></div><div class="mb2 mb3"><div class="ml2">📈 Augmenter</div><div class="mv">2 séances faciles → +2kg</div></div></div>
+      </div>
+    </div>
+    <div class="tip tok">✅ Fin séance Lundi — Whey + Créatine dans les 30 min !</div>
+  </div>
+
+  <!-- MARDI -->
+  <div id="em" class="ec">
+    <div style="background:linear-gradient(135deg,#1e3a8a,#2563eb);border-radius:var(--r);padding:13px 16px;margin-bottom:14px;text-align:center;">
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:3px;color:#fff;">MARDI — DOS + BICEPS</div>
+      <div style="font-size:11px;color:rgba(255,255,255,0.7);margin-top:2px;">Muscles du dos + Avant du bras · 60–70 min</div>
+    </div>
+    <div class="tip ti" style="margin-bottom:14px;">🌱 <strong>Si tu débutes :</strong> Le dos et les biceps aident à porter des charges (sacs, objets lourds). Commence le tirage poulie à 20–30kg — sens ton dos travailler avant d'augmenter.</div>
+
+    <div class="xcard">
+      <div class="xhd hb"><div><div class="xnum">Exercice 1 — Dos (machine)</div><div class="xname">Tirage poulie haute<span class="xfr">Tu tires une barre vers ta poitrine depuis une machine en hauteur</span></div></div><div class="xbdg bb">4 × 8</div></div>
+      <div class="xbody">
+        <div class="xdesc">👉 Machine câble du haut. Tu t'assis, attrapes la barre large (mains écartées), et tu tires vers ta poitrine. Tu sens le dos se contracter. Tu remontes lentement.</div>
+        <img class="xgif" src="https://www.inspireusafoundation.org/wp-content/uploads/2022/01/lat-pulldown.gif" alt="Tirage poulie" onerror="this.style.display='none'">
+        <div class="breath"><div class="breath-t">🫁 Respiration</div><div class="breath-r"><div class="bc ex"><span class="ba2">😤</span><span class="bl">SOUFFLE</span><span class="bw">En tirant vers toi</span></div><div class="bc in"><span class="ba2">😮</span><span class="bl">INSPIRE</span><span class="bw">En relâchant vers le haut</span></div></div></div>
+        <div class="mg2"><div class="mb2 mg3"><div class="ml2">🏁 Poids départ</div><div class="mv">40–50 kg</div></div><div class="mb2 mb3"><div class="ml2">📈 Augmenter</div><div class="mv">2 séances faciles → +5kg</div></div></div>
+      </div>
+    </div>
+
+    <div class="xcard">
+      <div class="xhd hb"><div><div class="xnum">Exercice 2 — Dos (câble)</div><div class="xname">Rowing = Tirer vers son ventre<span class="xfr">Comme le rameur — tu tires le poids vers ton ventre</span></div></div><div class="xbdg bb">3 × 10</div></div>
+      <div class="xbody">
+        <div class="xdesc">👉 Machine câble du bas. Tu t'assis, attrapes les poignées et tires vers ton ventre, dos bien droit. Tu ramènes les épaules en arrière en tirant.</div>
+        <img class="xgif" src="https://www.inspireusafoundation.org/wp-content/uploads/2021/11/seated-cable-row.gif" alt="Rowing" onerror="this.style.display='none'">
+        <div class="breath"><div class="breath-t">🫁 Respiration</div><div class="breath-r"><div class="bc ex"><span class="ba2">😤</span><span class="bl">SOUFFLE</span><span class="bw">En tirant vers le ventre</span></div><div class="bc in"><span class="ba2">😮</span><span class="bl">INSPIRE</span><span class="bw">En relâchant</span></div></div></div>
+        <div class="mg2"><div class="mb2 mg3"><div class="ml2">🏁 Poids départ</div><div class="mv">30–40 kg</div></div><div class="mb2 mb3"><div class="ml2">📈 Augmenter</div><div class="mv">2 séances faciles → +5kg</div></div></div>
+        <div class="tip tw">⚠️ Ne te penche pas en arrière — reste droit, ce sont les bras qui travaillent</div>
+      </div>
+    </div>
+
+    <div class="sl cb">Biceps = Avant du bras — La bosse</div>
+
+    <div class="xcard">
+      <div class="xhd hb"><div><div class="xnum">Exercice 3 — Biceps (barre)</div><div class="xname">Curl barre = Lever la barre vers soi<span class="xfr">Tu plies les bras pour monter la barre vers tes épaules</span></div></div><div class="xbdg bb">4 × 10</div></div>
+      <div class="xbody">
+        <div class="xdesc">👉 Debout, barre tenue (paumes vers le haut). Tu plies les coudes pour monter vers tes épaules, puis tu redescends lentement. Les coudes restent collés contre le corps.</div>
+        <img class="xgif" src="https://www.inspireusafoundation.org/wp-content/uploads/2021/11/barbell-curl.gif" alt="Curl barre" onerror="this.style.display='none'">
+        <div class="breath"><div class="breath-t">🫁 Respiration</div><div class="breath-r"><div class="bc ex"><span class="ba2">😤</span><span class="bl">SOUFFLE</span><span class="bw">En montant la barre</span></div><div class="bc in"><span class="ba2">😮</span><span class="bl">INSPIRE</span><span class="bw">En redescendant</span></div></div></div>
+        <div class="mg2"><div class="mb2 mg3"><div class="ml2">🏁 Poids départ</div><div class="mv">20–25 kg</div></div><div class="mb2 mb3"><div class="ml2">📈 Augmenter</div><div class="mv">2 séances faciles → +2,5kg</div></div></div>
+      </div>
+    </div>
+
+    <div class="xcard">
+      <div class="xhd hb"><div><div class="xnum">Exercice 4 — Biceps (haltères)</div><div class="xname">Curl marteau = Pouces vers le haut<span class="xfr">Comme tenir un marteau — les pouces pointent vers le plafond</span></div></div><div class="xbdg bb">3 × 12</div></div>
+      <div class="xbody">
+        <div class="xdesc">👉 Deux haltères, pouces vers le haut (comme un marteau). Tu montes un bras puis l'autre en alternance. Travaille le biceps + un muscle dessous qui rend le bras plus épais.</div>
+        <img class="xgif" src="https://www.inspireusafoundation.org/wp-content/uploads/2021/11/hammer-curl.gif" alt="Curl marteau" onerror="this.style.display='none'">
+        <div class="breath"><div class="breath-t">🫁 Respiration</div><div class="breath-r"><div class="bc ex"><span class="ba2">😤</span><span class="bl">SOUFFLE</span><span class="bw">En montant l'haltère</span></div><div class="bc in"><span class="ba2">😮</span><span class="bl">INSPIRE</span><span class="bw">En redescendant</span></div></div></div>
+        <div class="mg2"><div class="mb2 mg3"><div class="ml2">🏁 Poids départ</div><div class="mv">10–14 kg/côté</div></div><div class="mb2 mb3"><div class="ml2">📈 Augmenter</div><div class="mv">2 séances faciles → +2kg</div></div></div>
+      </div>
+    </div>
+    <div class="tip tok">✅ Fin séance Mardi — Whey + Créatine dans les 30 min !</div>
+  </div>
+
+  <!-- JEUDI -->
+  <div id="ej" class="ec">
+    <div style="background:linear-gradient(135deg,#065f46,#059669);border-radius:var(--r);padding:13px 16px;margin-bottom:14px;text-align:center;">
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:3px;color:#fff;">JEUDI — ÉPAULES + AVANT-BRAS</div>
+      <div style="font-size:11px;color:rgba(255,255,255,0.7);margin-top:2px;">🎯 Ta priorité — Épaules larges = silhouette en V · 60–70 min</div>
+    </div>
+    <div class="tip ti" style="margin-bottom:14px;">🌱 <strong>Si tu débutes :</strong> Les épaules sont fragiles — c'est probablement là que tu sens la douleur quand tu portes des sacs. Commence à 4–6kg pour les élévations. Brûlure = ok · douleur à l'articulation = trop lourd.</div>
+
+    <div class="xcard">
+      <div class="xhd hg"><div><div class="xnum">Exercice 1 — Épaules (principal)</div><div class="xname">Développé militaire haltères<span class="xfr">Assis · tu pousses les haltères vers le plafond</span></div></div><div class="xbdg bg">4 × 10</div></div>
+      <div class="xbody">
+        <div class="xdesc">👉 Assis sur un banc, dos droit. Un haltère dans chaque main au niveau des épaules. Tu pousses les deux vers le haut jusqu'à ce que les bras soient tendus, puis tu redescends. Exercice roi pour les épaules larges.</div>
+        <img class="xgif" src="https://www.inspireusafoundation.org/wp-content/uploads/2021/11/seated-dumbbell-shoulder-press.gif" alt="Développé militaire" onerror="this.style.display='none'">
+        <div class="breath"><div class="breath-t">🫁 Respiration</div><div class="breath-r"><div class="bc ex"><span class="ba2">😤</span><span class="bl">SOUFFLE</span><span class="bw">En poussant vers le haut</span></div><div class="bc in"><span class="ba2">😮</span><span class="bl">INSPIRE</span><span class="bw">En redescendant</span></div></div></div>
+        <div class="mg2"><div class="mb2 mg3"><div class="ml2">🏁 Poids départ</div><div class="mv">12–16 kg/côté</div></div><div class="mb2 mb3"><div class="ml2">📈 Augmenter</div><div class="mv">2 séances faciles → +2kg</div></div></div>
+      </div>
+    </div>
+
+    <div class="xcard">
+      <div class="xhd hg"><div><div class="xnum">Exercice 2 — Épaules larges</div><div class="xname">Élévations latérales = Lever les bras sur les côtés<span class="xfr">Comme un oiseau qui ouvre les ailes — donne les épaules larges</span></div></div><div class="xbdg bg">4 × 12</div></div>
+      <div class="xbody">
+        <div class="xdesc">👉 Debout, un haltère dans chaque main. Tu lèves les deux bras sur les côtés jusqu'à la hauteur des épaules, pas plus haut. C'est l'exercice qui crée la silhouette en V.</div>
+        <img class="xgif" src="https://www.inspireusafoundation.org/wp-content/uploads/2021/11/dumbbell-lateral-raise.gif" alt="Élévations latérales" onerror="this.style.display='none'">
+        <div class="breath"><div class="breath-t">🫁 Respiration</div><div class="breath-r"><div class="bc ex"><span class="ba2">😤</span><span class="bl">SOUFFLE</span><span class="bw">En levant les bras</span></div><div class="bc in"><span class="ba2">😮</span><span class="bl">INSPIRE</span><span class="bw">En redescendant</span></div></div></div>
+        <div class="mg2"><div class="mb2 mg3"><div class="ml2">🏁 Poids départ</div><div class="mv">6–8 kg/côté</div></div><div class="mb2 mb3"><div class="ml2">📈 Augmenter</div><div class="mv">2 séances faciles → +1-2kg</div></div></div>
+        <div class="tip tw">⚠️ Prends très léger au début — la brûlure dans l'épaule est normale et bon signe</div>
+      </div>
+    </div>
+
+    <div class="xcard">
+      <div class="xhd hg"><div><div class="xnum">Exercice 3 — Épaules arrière</div><div class="xname">Oiseau = Élévations vers l'arrière<span class="xfr">Penché en avant · tu lèves les bras vers l'arrière</span></div></div><div class="xbdg bg">3 × 12</div></div>
+      <div class="xbody">
+        <div class="xdesc">👉 Corps penché à 45°, haltères dans les mains. Tu lèves les bras vers les côtés et légèrement vers l'arrière. Travaille la partie arrière de l'épaule — crucial pour corriger la posture et maintenir les épaules droites.</div>
+        <img class="xgif" src="https://www.inspireusafoundation.org/wp-content/uploads/2021/11/bent-over-dumbbell-rear-delt-raise.gif" alt="Oiseau" onerror="this.style.display='none'">
+        <div class="breath"><div class="breath-t">🫁 Respiration</div><div class="breath-r"><div class="bc ex"><span class="ba2">😤</span><span class="bl">SOUFFLE</span><span class="bw">En levant les bras</span></div><div class="bc in"><span class="ba2">😮</span><span class="bl">INSPIRE</span><span class="bw">En redescendant</span></div></div></div>
+        <div class="mg2"><div class="mb2 mg3"><div class="ml2">🏁 Poids départ</div><div class="mv">6–8 kg/côté</div></div><div class="mb2 mb3"><div class="ml2">📈 Augmenter</div><div class="mv">2 séances faciles → +1-2kg</div></div></div>
+      </div>
+    </div>
+    <div class="tip tok">✅ Fin séance Jeudi — Whey + Créatine dans les 30 min !</div>
+  </div>
+
+  <!-- VENDREDI -->
+  <div id="ev" class="ec">
+    <div style="background:linear-gradient(135deg,#4c1d95,#7c3aed);border-radius:var(--r);padding:13px 16px;margin-bottom:14px;text-align:center;">
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:3px;color:#fff;">VENDREDI — JAMBES + ABDOS</div>
+      <div style="font-size:11px;color:rgba(255,255,255,0.7);margin-top:2px;">🔥 Beau ventre + Fondation · 60–70 min</div>
+    </div>
+    <div class="tip tp" style="margin-bottom:14px;">💡 <strong>Pourquoi les jambes ?</strong> Les jambes sont les plus gros muscles du corps. En les travaillant, ton corps produit de la testostérone qui aide TOUS tes autres muscles à grossir plus vite.</div>
+    <div class="tip ti" style="margin-bottom:14px;">🌱 <strong>Si tu débutes :</strong> Pour le squat, commence sans barre ou avec la barre vide (20kg) — apprends d'abord à t'accroupir correctement. Pour les abdos, planche 20 secondes et crunchs lents.</div>
+
+    <div class="xcard">
+      <div class="xhd hp"><div><div class="xnum">Exercice 1 — Cuisses</div><div class="xname">Squat = S'accroupir avec la barre<span class="xfr">Tu descends comme pour t'asseoir puis tu te relèves</span></div></div><div class="xbdg bp">4 × 10</div></div>
+      <div class="xbody">
+        <div class="xdesc">👉 Barre sur les épaules (pas sur le cou). Tu t'accroupis lentement jusqu'à ce que tes cuisses soient parallèles au sol, puis tu te relèves. Dos droit, talons au sol.</div>
+        <img class="xgif" src="https://www.inspireusafoundation.org/wp-content/uploads/2021/11/barbell-back-squat.gif" alt="Squat" onerror="this.style.display='none'">
+        <div class="breath"><div class="breath-t">🫁 Respiration — Squat spécial !</div><div class="breath-r"><div class="bc in"><span class="ba2">😮</span><span class="bl">INSPIRE</span><span class="bw">En descendant</span></div><div class="bc ex"><span class="ba2">😤</span><span class="bl">SOUFFLE FORT</span><span class="bw">En remontant</span></div></div></div>
+        <div class="mg2"><div class="mb2 mg3"><div class="ml2">🏁 Poids départ</div><div class="mv">40–60 kg</div></div><div class="mb2 mb3"><div class="ml2">📈 Augmenter</div><div class="mv">2 séances faciles → +5kg</div></div></div>
+      </div>
+    </div>
+
+    <div class="xcard">
+      <div class="xhd hp"><div><div class="xnum">Exercice 2 — Cuisses (machine)</div><div class="xname">Presse à cuisses = Pousser avec les jambes<span class="xfr">Tu es assis · tu pousses une grande plaque avec tes pieds</span></div></div><div class="xbdg bp">3 × 12</div></div>
+      <div class="xbody">
+        <div class="xdesc">👉 Machine où tu t'assis et poses les pieds sur une plaque. Tu pousses loin de toi avec les jambes, puis tu ramènes lentement. Plus simple que le squat, sans risque pour le dos.</div>
+        <img class="xgif" src="https://www.inspireusafoundation.org/wp-content/uploads/2021/11/leg-press.gif" alt="Presse cuisses" onerror="this.style.display='none'">
+        <div class="breath"><div class="breath-t">🫁 Respiration</div><div class="breath-r"><div class="bc ex"><span class="ba2">😤</span><span class="bl">SOUFFLE</span><span class="bw">En poussant la plaque</span></div><div class="bc in"><span class="ba2">😮</span><span class="bl">INSPIRE</span><span class="bw">En ramenant vers toi</span></div></div></div>
+        <div class="mg2"><div class="mb2 mg3"><div class="ml2">🏁 Poids départ</div><div class="mv">60–80 kg</div></div><div class="mb2 mb3"><div class="ml2">📈 Augmenter</div><div class="mv">2 séances faciles → +10kg</div></div></div>
+      </div>
+    </div>
+
+    <div class="sl cp">🔥 Abdos = Beau ventre</div>
+    <div class="card lp">
+      <div style="display:grid;gap:9px;">
+        <div style="background:var(--pur-l);border-radius:8px;padding:11px 13px;display:flex;align-items:center;justify-content:space-between;gap:10px;">
+          <div><div style="font-weight:700;font-size:13px;color:var(--txt);">Crunchs = Contracter le ventre</div><div style="font-size:12px;color:var(--mut);margin-top:2px;">Allongé · soulèves les épaules · contractes le ventre · redescends lentement</div><div style="font-size:12px;color:var(--pur);margin-top:3px;">🫁 Souffle en montant · Inspire en descendant</div></div>
+          <div style="background:var(--pur);color:#fff;font-family:'Bebas Neue',sans-serif;font-size:17px;padding:5px 11px;border-radius:6px;flex-shrink:0;">3×20</div>
+        </div>
+        <div style="background:var(--pur-l);border-radius:8px;padding:11px 13px;display:flex;align-items:center;justify-content:space-between;gap:10px;">
+          <div><div style="font-weight:700;font-size:13px;color:var(--txt);">Planche = Tenir en position</div><div style="font-size:12px;color:var(--mut);margin-top:2px;">Appuyé sur avant-bras et pieds · corps droit · tu tiens sans bouger</div><div style="font-size:12px;color:var(--pur);margin-top:3px;">🫁 Respire normalement — ne bloque jamais</div></div>
+          <div style="background:var(--pur);color:#fff;font-family:'Bebas Neue',sans-serif;font-size:17px;padding:5px 11px;border-radius:6px;flex-shrink:0;">3×45s</div>
+        </div>
+        <div style="background:var(--pur-l);border-radius:8px;padding:11px 13px;display:flex;align-items:center;justify-content:space-between;gap:10px;">
+          <div><div style="font-weight:700;font-size:13px;color:var(--txt);">Relevé de jambes suspendu</div><div style="font-size:12px;color:var(--mut);margin-top:2px;">Accroché à une barre · tu montes les genoux vers la poitrine · tu contrôles la descente</div><div style="font-size:12px;color:var(--pur);margin-top:3px;">🫁 Souffle en montant · Inspire en descendant</div></div>
+          <div style="background:var(--pur);color:#fff;font-family:'Bebas Neue',sans-serif;font-size:17px;padding:5px 11px;border-radius:6px;flex-shrink:0;">3×12</div>
+        </div>
+      </div>
+    </div>
+    <div class="tip tok">✅ Fin séance Vendredi — Whey + Créatine dans les 30 min !</div>
+  </div>
+</div>
+
+<!-- ════════════════ CHRONO ════════════════ -->
+<div id="timer" class="sec">
+  <div class="pg-title">⏱️ CHRONO REPOS</div>
+  <div class="pg-sub">Lance le timer après chaque série · 90 secondes standard</div>
+
+  <div class="tw2">
+    <div class="tnum" id="tnum">01:30</div>
+    <div class="tlbl" id="tlbl">Prêt · Lance après ta série</div>
+    <div class="tbar-w"><div class="tbar" id="tbar" style="width:100%;"></div></div>
+    <div class="tbtns">
+      <button class="tbtn s" id="tbtn" onclick="tgo()">▶ Démarrer</button>
+      <button class="tbtn r" onclick="treset()">↺ Reset</button>
+    </div>
+    <div class="tpre">
+      <div class="tp2" onclick="tset(60)">60 sec</div>
+      <div class="tp2" onclick="tset(90)">90 sec ✓</div>
+      <div class="tp2" onclick="tset(120)">2 min</div>
+    </div>
+  </div>
+
+  <div class="card la">
+    <div style="font-size:12px;font-weight:700;color:var(--acc);text-transform:uppercase;letter-spacing:1px;margin-bottom:10px;">📏 Combien de repos ?</div>
+    <div style="display:grid;gap:7px;">
+      <div style="display:flex;gap:10px;align-items:center;background:var(--acc-l);border-radius:8px;padding:9px 11px;"><span style="font-size:17px;">⚡</span><div><strong>90 secondes entre chaque série</strong> — le standard<br><span style="font-size:12px;color:var(--mut);">Assez pour récupérer, pas trop pour perdre le rythme</span></div></div>
+      <div style="display:flex;gap:10px;align-items:center;background:var(--acc-l);border-radius:8px;padding:9px 11px;"><span style="font-size:17px;">🏋️</span><div><strong>2 minutes entre exercices différents</strong><br><span style="font-size:12px;color:var(--mut);">Quand tu passes d'un exercice à un autre</span></div></div>
+      <div style="display:flex;gap:10px;align-items:center;background:var(--acc-l);border-radius:8px;padding:9px 11px;"><span style="font-size:17px;">💪</span><div><strong>3 minutes si poids très lourds</strong><br><span style="font-size:12px;color:var(--mut);">Si tu forces vraiment fort sur les grosses charges</span></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════ 3 MOIS ════════════════ -->
+<div id="progression" class="sec">
+  <div class="pg-title">MES 3 MOIS</div>
+  <div class="pg-sub">Clique sur un mois pour voir les objectifs et le planning</div>
+
+  <!-- 3 PROPOSITIONS -->
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:20px;">
+    <div onclick="showM('m1',0)" style="cursor:pointer;border-radius:var(--r);overflow:hidden;border:2px solid var(--acc-b);transition:transform .2s;" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform='none'">
+      <div style="background:linear-gradient(135deg,#4f46e5,#6366f1);padding:14px 10px;text-align:center;"><div style="font-family:'Bebas Neue',sans-serif;font-size:34px;color:#fff;line-height:1;">01</div><div style="font-size:10px;font-weight:700;letter-spacing:2px;color:rgba(255,255,255,0.8);text-transform:uppercase;margin-top:2px;">Fondation</div><div style="font-size:9px;color:rgba(255,255,255,0.55);margin-top:2px;">Sem. 1–4</div></div>
+      <div style="background:var(--acc-l);padding:10px;font-size:11px;color:#374151;line-height:1.7;">🧠 Apprendre les mouvements<br>📝 Noter les poids de départ<br>💪 Sentir chaque muscle<br>🥤 Installer la nutrition</div>
+    </div>
+    <div onclick="showM('m2',1)" style="cursor:pointer;border-radius:var(--r);overflow:hidden;border:2px solid var(--blu-b);transition:transform .2s;" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform='none'">
+      <div style="background:linear-gradient(135deg,#2563eb,#3b82f6);padding:14px 10px;text-align:center;"><div style="font-family:'Bebas Neue',sans-serif;font-size:34px;color:#fff;line-height:1;">02</div><div style="font-size:10px;font-weight:700;letter-spacing:2px;color:rgba(255,255,255,0.8);text-transform:uppercase;margin-top:2px;">Progression</div><div style="font-size:9px;color:rgba(255,255,255,0.55);margin-top:2px;">Sem. 5–8</div></div>
+      <div style="background:var(--blu-l);padding:10px;font-size:11px;color:#374151;line-height:1.7;">📈 +10–20% sur les poids<br>👀 Premiers changements visibles<br>⏱️ Repos réduit à 75 sec<br>🔥 Planche 45 secondes</div>
+    </div>
+    <div onclick="showM('m3',2)" style="cursor:pointer;border-radius:var(--r);overflow:hidden;border:2px solid var(--pur-b);transition:transform .2s;" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform='none'">
+      <div style="background:linear-gradient(135deg,#7c3aed,#8b5cf6);padding:14px 10px;text-align:center;"><div style="font-family:'Bebas Neue',sans-serif;font-size:34px;color:#fff;line-height:1;">03</div><div style="font-size:10px;font-weight:700;letter-spacing:2px;color:rgba(255,255,255,0.8);text-transform:uppercase;margin-top:2px;">Transformation</div><div style="font-size:9px;color:rgba(255,255,255,0.55);margin-top:2px;">Sem. 9–12</div></div>
+      <div style="background:var(--pur-l);padding:10px;font-size:11px;color:#374151;line-height:1.7;">🔥 Intensité maximale<br>📊 +30–40% vs mois 1<br>📸 Photo bilan semaine 12<br>👁️ Silhouette en V visible</div>
+    </div>
+  </div>
+
+  <div style="height:1px;background:var(--bdr);margin-bottom:18px;"></div>
+
+  <div class="msel">
+    <div class="mbtn on1" onclick="showM('m1',0)"><span class="mn">01</span><span class="ml">Fondation</span><span class="mw">Sem. 1–4</span></div>
+    <div class="mbtn" onclick="showM('m2',1)"><span class="mn">02</span><span class="ml">Progression</span><span class="mw">Sem. 5–8</span></div>
+    <div class="mbtn" onclick="showM('m3',2)"><span class="mn">03</span><span class="ml">Transformation</span><span class="mw">Sem. 9–12</span></div>
+  </div>
+
+  <!-- MOIS 1 -->
+  <div id="m1" class="mc on">
+    <div class="mhdr h1"><div class="mhdr-num">01</div><div><span class="mhdr-title">Fondation & Apprentissage</span><span class="mhdr-sub">Semaines 1 à 4 · Tu poses les bases</span></div></div>
+    <div class="sl ca">🎯 Objectifs</div>
+    <div class="or o1"><span class="oi">🧠</span><div class="ot"><strong>Technique avant tout</strong>Apprends les mouvements correctement. Pas de douleur, pas d'ego. Forme parfaite sur chaque exercice.</div></div>
+    <div class="or o1"><span class="oi">📝</span><div class="ot"><strong>Note tes poids de départ</strong>Chaque exercice, chaque séance. C'est la base pour mesurer ta progression.</div></div>
+    <div class="or o1"><span class="oi">🥤</span><div class="ot"><strong>Installe la nutrition</strong>Whey post-séance + Créatine tous les jours + fromage blanc avant dodo.</div></div>
+    <div class="sl ca">📅 Planning semaine</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:14px;">
+      <div class="jb3 jlun"><span class="jb3-day">Lundi</span><span class="jb3-muscles">Pecs + Triceps</span><span class="jb3-detail">Apprendre le mouvement · léger</span></div>
+      <div class="jb3 jmar"><span class="jb3-day">Mardi</span><span class="jb3-muscles">Dos + Biceps</span><span class="jb3-detail">Tirage poulie · curl barre</span></div>
+      <div class="jb3 jmer"><span class="jb3-day">Mercredi</span><span class="jb3-muscles">Récupération</span><span class="jb3-detail">Sauna → Hammam → Piscine</span></div>
+      <div class="jb3 jjeu"><span class="jb3-day">Jeudi</span><span class="jb3-muscles">Épaules</span><span class="jb3-detail">4–6kg · sentir la brûlure</span></div>
+      <div class="jb3 jven"><span class="jb3-day">Vendredi</span><span class="jb3-muscles">Jambes + Abdos</span><span class="jb3-detail">Squat léger · planche 20s</span></div>
+      <div class="jb3 jsam"><span class="jb3-day">Samedi</span><span class="jb3-muscles">Piscine + Jacuzzi</span><span class="jb3-detail">Nage douce · récup</span></div>
+      <div class="jb3 jdim"><span class="jb3-day">Dimanche</span><span class="jb3-muscles">Repos complet</span><span class="jb3-detail">Le muscle pousse aujourd'hui</span></div>
+    </div>
+    <div class="sl ca">💪 Poids cibles</div>
+    <div class="pr"><div><div class="pn">Développé couché haltères</div><div class="pd">Technique parfaite · descends bien bas</div></div><span class="pbdg pb1">4×8 · 16–20kg/côté</span></div>
+    <div class="pr"><div><div class="pn">Tirage poulie haute</div><div class="pd">Prise large · dos droit</div></div><span class="pbdg pb1">4×8 · 40–50kg</span></div>
+    <div class="pr"><div><div class="pn">Curl barre</div><div class="pd">Coudes collés · montée contrôlée</div></div><span class="pbdg pb1">4×10 · 20–25kg</span></div>
+    <div class="pr"><div><div class="pn">Développé militaire</div><div class="pd">Assis · descends bien aux épaules</div></div><span class="pbdg pb1">4×10 · 12–16kg/côté</span></div>
+    <div class="pr"><div><div class="pn">Élévations latérales</div><div class="pd">Très léger · forme avant tout</div></div><span class="pbdg pb1">4×12 · 6–8kg/côté</span></div>
+    <div class="pr"><div><div class="pn">Squat barre</div><div class="pd">Commence sans barre ou barre vide</div></div><span class="pbdg pb1">4×10 · 40–60kg</span></div>
+    <div class="tip ti" style="margin-top:10px;">💡 Mois 1 = installer les habitudes. Tu ne verras pas encore de gros changements — c'est normal. Le corps s'adapte en silence.</div>
+  </div>
+
+  <!-- MOIS 2 -->
+  <div id="m2" class="mc">
+    <div class="mhdr h2"><div class="mhdr-num">02</div><div><span class="mhdr-title">Progression & Intensité</span><span class="mhdr-sub">Semaines 5 à 8 · On monte les poids</span></div></div>
+    <div class="sl cb">🎯 Objectifs</div>
+    <div class="or o2"><span class="oi">📈</span><div class="ot"><strong>+10 à 20% sur les poids</strong>Chaque exercice doit être plus lourd qu'au mois 1. Si c'est pas le cas, tu n'as pas assez mangé.</div></div>
+    <div class="or o2"><span class="oi">👀</span><div class="ot"><strong>Premiers changements visibles</strong>Épaules qui s'élargissent, bras qui grossissent. Les gens autour de toi commencent à remarquer.</div></div>
+    <div class="or o2"><span class="oi">⏱️</span><div class="ot"><strong>Repos réduit à 75 secondes</strong>Entre les séries. La brûlure que tu sens = très bon signe.</div></div>
+    <div class="sl cb">📅 Planning semaine</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:14px;">
+      <div class="jb3 jlun"><span class="jb3-day">Lundi</span><span class="jb3-muscles">Pecs + Triceps</span><span class="jb3-detail">+2kg vs mois 1 · 4×8</span></div>
+      <div class="jb3 jmar"><span class="jb3-day">Mardi</span><span class="jb3-muscles">Dos + Biceps</span><span class="jb3-detail">+5kg poulie · +2,5kg curl</span></div>
+      <div class="jb3 jmer"><span class="jb3-day">Mercredi</span><span class="jb3-muscles">Récupération</span><span class="jb3-detail">Sauna → Hammam → Étirements</span></div>
+      <div class="jb3 jjeu"><span class="jb3-day">Jeudi</span><span class="jb3-muscles">Épaules + Avant-bras</span><span class="jb3-detail">+2kg · élévations propres</span></div>
+      <div class="jb3 jven"><span class="jb3-day">Vendredi</span><span class="jb3-muscles">Jambes + Abdos</span><span class="jb3-detail">Squat avec barre · crunchs 3×20</span></div>
+      <div class="jb3 jsam"><span class="jb3-day">Samedi</span><span class="jb3-muscles">Piscine + Jacuzzi</span><span class="jb3-detail">30–40 min nage · jacuzzi 20min</span></div>
+      <div class="jb3 jdim"><span class="jb3-day">Dimanche</span><span class="jb3-muscles">Repos complet</span><span class="jb3-detail">Marche max 30 min</span></div>
+    </div>
+    <div class="sl cb">💪 Poids cibles</div>
+    <div class="pr"><div><div class="pn">Développé couché haltères</div><div class="pd">+2kg par haltère vs mois 1</div></div><span class="pbdg pb2">4×8 · +2kg/côté</span></div>
+    <div class="pr"><div><div class="pn">Tirage poulie haute</div><div class="pd">+5kg vs mois 1</div></div><span class="pbdg pb2">4×8 · +5kg</span></div>
+    <div class="pr"><div><div class="pn">Curl barre</div><div class="pd">+2,5 à 5kg</div></div><span class="pbdg pb2">4×10 · +2,5–5kg</span></div>
+    <div class="pr"><div><div class="pn">Développé militaire</div><div class="pd">+2kg par haltère</div></div><span class="pbdg pb2">4×10 · +2kg/côté</span></div>
+    <div class="pr"><div><div class="pn">Élévations latérales</div><div class="pd">+1–2kg · technique propre</div></div><span class="pbdg pb2">4×12 · +1–2kg/côté</span></div>
+    <div class="tip tok" style="margin-top:10px;">✅ Mois 2 = les gens autour de toi commencent à remarquer. Continue exactement comme ça.</div>
+  </div>
+
+  <!-- MOIS 3 -->
+  <div id="m3" class="mc">
+    <div class="mhdr h3"><div class="mhdr-num">03</div><div><span class="mhdr-title">Transformation & Résultats</span><span class="mhdr-sub">Semaines 9 à 12 · Le final push</span></div></div>
+    <div class="sl cp">🎯 Objectifs</div>
+    <div class="or o3"><span class="oi">🔥</span><div class="ot"><strong>Intensité maximale</strong>Les 4 dernières semaines sont les plus importantes. Pas de relâchement.</div></div>
+    <div class="or o3"><span class="oi">📊</span><div class="ot"><strong>+20 à 40% vs mois 1</strong>Si tu as bien mangé et dormi, c'est possible et même attendu.</div></div>
+    <div class="or o3"><span class="oi">📸</span><div class="ot"><strong>Photo bilan semaine 12</strong>Même heure, même endroit, même pose que ta photo de départ.</div></div>
+    <div class="sl cp">📅 Planning semaine</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:14px;">
+      <div class="jb3 jlun"><span class="jb3-day">Lundi</span><span class="jb3-muscles">Pecs + Triceps</span><span class="jb3-detail">+6kg vs mois 1 · intensité max</span></div>
+      <div class="jb3 jmar"><span class="jb3-day">Mardi</span><span class="jb3-muscles">Dos + Biceps</span><span class="jb3-detail">+15kg poulie · bras épais</span></div>
+      <div class="jb3 jmer"><span class="jb3-day">Mercredi</span><span class="jb3-muscles">Récupération</span><span class="jb3-detail">Sauna → Hammam → Piscine</span></div>
+      <div class="jb3 jjeu"><span class="jb3-day">Jeudi</span><span class="jb3-muscles">Épaules + Avant-bras</span><span class="jb3-detail">+5kg · silhouette en V visible</span></div>
+      <div class="jb3 jven"><span class="jb3-day">Vendredi</span><span class="jb3-muscles">Jambes + Abdos</span><span class="jb3-detail">Squat lourd · planche 45s</span></div>
+      <div class="jb3 jsam"><span class="jb3-day">Samedi</span><span class="jb3-muscles">Piscine + Jacuzzi</span><span class="jb3-detail">Récup optimale · bilan corps</span></div>
+      <div class="jb3 jdim"><span class="jb3-day">Dimanche</span><span class="jb3-muscles">Repos complet</span><span class="jb3-detail">📸 Photo bilan semaine 12 !</span></div>
+    </div>
+    <div class="sl cp">💪 Poids cibles</div>
+    <div class="pr"><div><div class="pn">Développé couché haltères</div><div class="pd">+6kg par haltère vs mois 1</div></div><span class="pbdg pb3">4×8 · +6kg/côté</span></div>
+    <div class="pr"><div><div class="pn">Tirage poulie haute</div><div class="pd">+15–20kg vs mois 1</div></div><span class="pbdg pb3">4×8 · +15–20kg</span></div>
+    <div class="pr"><div><div class="pn">Curl barre</div><div class="pd">+5–10kg vs mois 1</div></div><span class="pbdg pb3">4×10 · +5–10kg</span></div>
+    <div class="pr"><div><div class="pn">Développé militaire</div><div class="pd">+4–6kg par haltère vs mois 1</div></div><span class="pbdg pb3">4×10 · +4–6kg/côté</span></div>
+    <div class="pr"><div><div class="pn">Élévations latérales</div><div class="pd">+3–5kg · épaules larges garanties</div></div><span class="pbdg pb3">4×12 · +3–5kg/côté</span></div>
+    <div class="tip tp" style="margin-top:10px;">🏆 Mois 3 = transformation visible. Si tu as suivi à 100%, tu n'es plus le même.</div>
+  </div>
+</div>
+
+<!-- ════════════════ NUTRITION ════════════════ -->
+<div id="nutrition" class="sec">
+  <div class="pg-title">MES ALIMENTS</div>
+  <div class="pg-sub">Ce que tu manges · pourquoi · combien · comment · quantité par semaine</div>
+
+  <!-- TABLEAU RÉCAP -->
+  <div class="sl ca">📊 Résumé — ce que tu manges chaque jour</div>
+  <div class="card la" style="padding:0;overflow:hidden;">
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;background:var(--acc-l);padding:9px 13px;gap:6px;border-bottom:1px solid var(--acc-b);">
+      <div style="font-size:10px;font-weight:700;color:var(--acc);text-transform:uppercase;letter-spacing:1px;">Moment</div>
+      <div style="font-size:10px;font-weight:700;color:var(--acc);text-transform:uppercase;letter-spacing:1px;">Aliment</div>
+      <div style="font-size:10px;font-weight:700;color:var(--acc);text-transform:uppercase;letter-spacing:1px;">Quantité</div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;padding:8px 13px;gap:6px;border-bottom:1px solid #f3f4f6;align-items:center;"><div style="font-size:12px;font-weight:600;">🌅 Réveil</div><div style="font-size:12px;">💧 Eau</div><div style="font-size:12px;font-weight:700;color:var(--acc);">500ml</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;padding:8px 13px;gap:6px;background:var(--bg);border-bottom:1px solid #f3f4f6;align-items:center;"><div style="font-size:12px;font-weight:600;">🍳 Petit-déj</div><div style="font-size:12px;">Œufs · Flocons · Banane</div><div style="font-size:12px;font-weight:700;color:var(--acc);">4 · 80g · 1</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;padding:8px 13px;gap:6px;border-bottom:1px solid #f3f4f6;align-items:center;"><div style="font-size:12px;font-weight:600;">☕ 10h30</div><div style="font-size:12px;">Yaourt grec · Amandes</div><div style="font-size:12px;font-weight:700;color:var(--acc);">1 pot · 30g</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;padding:8px 13px;gap:6px;background:var(--bg);border-bottom:1px solid #f3f4f6;align-items:center;"><div style="font-size:12px;font-weight:600;">🍚 12h30</div><div style="font-size:12px;">Riz · Poulet/Thon · Légumes</div><div style="font-size:12px;font-weight:700;color:var(--acc);">200g · 200g · libre</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;padding:8px 13px;gap:6px;border-bottom:1px solid #f3f4f6;align-items:center;"><div style="font-size:12px;font-weight:600;">🍌 16h00</div><div style="font-size:12px;">Banane (avant salle)</div><div style="font-size:12px;font-weight:700;color:var(--acc);">1 seule</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;padding:8px 13px;gap:6px;background:var(--bg);border-bottom:1px solid #f3f4f6;align-items:center;"><div style="font-size:12px;font-weight:600;">🥤 Après séance</div><div style="font-size:12px;">Whey + lait + banane · Créatine + eau</div><div style="font-size:12px;font-weight:700;color:var(--acc);">30g · 300ml · 1 / 5g</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;padding:8px 13px;gap:6px;border-bottom:1px solid #f3f4f6;align-items:center;"><div style="font-size:12px;font-weight:600;">🥩 22h00</div><div style="font-size:12px;">Riz/Patate douce · Poulet/Saumon · Légumes</div><div style="font-size:12px;font-weight:700;color:var(--acc);">200g · 200g · libre</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;padding:8px 13px;gap:6px;background:var(--bg);align-items:center;"><div style="font-size:12px;font-weight:600;">🌙 23h30</div><div style="font-size:12px;">Fromage blanc</div><div style="font-size:12px;font-weight:700;color:var(--acc);">200g</div></div>
+  </div>
+
+  <!-- FICHES ALIMENTS -->
+  <div class="sl ca">🥩 Protéines</div>
+
+  <div class="alim" onclick="this.classList.toggle('ouvert')">
+    <div class="alim-hdr"><img class="alim-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Single_chicken_breast.jpg/320px-Single_chicken_breast.jpg" onerror="this.style.display='none'" alt="poulet"><div><div class="alim-nom">🍗 Filet de poulet</div><div class="alim-role">Protéine principale · 31g/100g</div></div><span class="alim-chevron">▼</span></div>
+    <div class="alim-detail"><img class="alim-grande-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Single_chicken_breast.jpg/640px-Single_chicken_breast.jpg" onerror="this.style.display='none'" alt="poulet">
+      <div class="alim-ligne">📏 <strong>Quantité/sem :</strong> 1,5 kg minimum — 200g midi + 200g soir</div>
+      <div class="alim-ligne">💡 <strong>Pourquoi :</strong> Protéine la plus propre, reconstruit tes muscles après la séance</div>
+      <div class="alim-ligne">🍳 <strong>Comment :</strong> Poêle 3–4 min chaque côté · huile d'olive + sel</div>
+      <div class="alim-ligne">⚡ <strong>Astuce :</strong> Cuis 600g le dimanche → tupperware → micro-ondes au bureau</div>
+    </div>
+  </div>
+
+  <div class="alim" onclick="this.classList.toggle('ouvert')">
+    <div class="alim-hdr"><img class="alim-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Eggs_together.jpg/320px-Eggs_together.jpg" onerror="this.style.display='none'" alt="oeufs"><div><div class="alim-nom">🥚 Œufs frais</div><div class="alim-role">6g protéines/œuf · vitamines D et B12</div></div><span class="alim-chevron">▼</span></div>
+    <div class="alim-detail"><img class="alim-grande-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Eggs_together.jpg/640px-Eggs_together.jpg" onerror="this.style.display='none'" alt="oeufs">
+      <div class="alim-ligne">📏 <strong>Quantité/sem :</strong> 2 boîtes de 18 — 4 œufs chaque matin</div>
+      <div class="alim-ligne">💡 <strong>Pourquoi :</strong> Contient les 9 acides aminés essentiels · ne jette JAMAIS le jaune</div>
+      <div class="alim-ligne">🍳 <strong>Comment :</strong> Poêle · huile d'olive · feu moyen · 3–4 min</div>
+    </div>
+  </div>
+
+  <div class="alim" onclick="this.classList.toggle('ouvert')">
+    <div class="alim-hdr"><img class="alim-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Canned_tuna_open.jpg/320px-Canned_tuna_open.jpg" onerror="this.style.display='none'" alt="thon"><div><div class="alim-nom">🐟 Thon en conserve (naturel)</div><div class="alim-role">25g protéines/100g · zéro cuisson</div></div><span class="alim-chevron">▼</span></div>
+    <div class="alim-detail"><img class="alim-grande-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Canned_tuna_open.jpg/640px-Canned_tuna_open.jpg" onerror="this.style.display='none'" alt="thon">
+      <div class="alim-ligne">📏 <strong>Quantité/sem :</strong> 4 boîtes — repas express bureau</div>
+      <div class="alim-ligne">💡 <strong>Pourquoi :</strong> Protéine ultra rapide · idéal quand pas le temps · prends au naturel</div>
+      <div class="alim-ligne">🍳 <strong>Comment :</strong> Ouvre → égoutte → mange avec riz. 2 minutes.</div>
+    </div>
+  </div>
+
+  <div class="alim" onclick="this.classList.toggle('ouvert')">
+    <div class="alim-hdr"><img class="alim-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/RedSalmon.jpg/320px-RedSalmon.jpg" onerror="this.style.display='none'" alt="saumon"><div><div class="alim-nom">🐠 Filet de saumon</div><div class="alim-role">Oméga-3 · récupération musculaire</div></div><span class="alim-chevron">▼</span></div>
+    <div class="alim-detail"><img class="alim-grande-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/RedSalmon.jpg/640px-RedSalmon.jpg" onerror="this.style.display='none'" alt="saumon">
+      <div class="alim-ligne">📏 <strong>Quantité/sem :</strong> 500g — 200g · 2–3 fois/semaine le soir</div>
+      <div class="alim-ligne">💡 <strong>Pourquoi :</strong> Les Oméga-3 réduisent l'inflammation · tu récupères 2× plus vite</div>
+      <div class="alim-ligne">🍳 <strong>Comment :</strong> Poêle chaude · huile d'olive · 4 min chaque côté</div>
+    </div>
+  </div>
+
+  <div class="sl ca">🍚 Glucides</div>
+
+  <div class="alim" onclick="this.classList.toggle('ouvert')">
+    <div class="alim-hdr"><img class="alim-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Uncooked_white_rice.jpg/320px-Uncooked_white_rice.jpg" onerror="this.style.display='none'" alt="riz"><div><div class="alim-nom">🍚 Riz long grain</div><div class="alim-role">Énergie longue durée · base chaque repas</div></div><span class="alim-chevron">▼</span></div>
+    <div class="alim-detail"><img class="alim-grande-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Uncooked_white_rice.jpg/640px-Uncooked_white_rice.jpg" onerror="this.style.display='none'" alt="riz">
+      <div class="alim-ligne">📏 <strong>Quantité/sem :</strong> 1 kg — 200g cuit par repas midi et soir</div>
+      <div class="alim-ligne">💡 <strong>Pourquoi :</strong> Libère l'énergie lentement · carburant de tes séances</div>
+      <div class="alim-ligne">🍳 <strong>Comment :</strong> 1 vol. cru + 2 vol. eau → 15 min feu doux couvercle</div>
+      <div class="alim-ligne">⚡ <strong>Astuce :</strong> Cuis 1 kg d'un coup → frigo 4 jours</div>
+    </div>
+  </div>
+
+  <div class="alim" onclick="this.classList.toggle('ouvert')">
+    <div class="alim-hdr"><img class="alim-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rolled_oats.jpg/320px-Rolled_oats.jpg" onerror="this.style.display='none'" alt="flocons"><div><div class="alim-nom">🌾 Flocons d'avoine</div><div class="alim-role">Énergie 3–4h · zéro cuisson</div></div><span class="alim-chevron">▼</span></div>
+    <div class="alim-detail"><img class="alim-grande-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rolled_oats.jpg/640px-Rolled_oats.jpg" onerror="this.style.display='none'" alt="flocons">
+      <div class="alim-ligne">📏 <strong>Quantité/sem :</strong> ~560g — 80g chaque matin</div>
+      <div class="alim-ligne">💡 <strong>Pourquoi :</strong> Tient jusqu'au déjeuner sans faim · aussi riche en protéines</div>
+      <div class="alim-ligne">🍳 <strong>Comment :</strong> Verse lait froid sur les flocons → attends 5 min → mange. Zéro cuisson.</div>
+      <div class="alim-ligne">⚠️ <strong>Important :</strong> Flocons classiques — pas les «instants» sucrés</div>
+    </div>
+  </div>
+
+  <div class="alim" onclick="this.classList.toggle('ouvert')">
+    <div class="alim-hdr"><img class="alim-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Bananas_white_background_DS.jpg/320px-Bananas_white_background_DS.jpg" onerror="this.style.display='none'" alt="bananes"><div><div class="alim-nom">🍌 Bananes</div><div class="alim-role">3 moments précis · potassium · anti-crampes</div></div><span class="alim-chevron">▼</span></div>
+    <div class="alim-detail"><img class="alim-grande-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Bananas_white_background_DS.jpg/640px-Bananas_white_background_DS.jpg" onerror="this.style.display='none'" alt="bananes">
+      <div class="alim-ligne">📏 <strong>Quantité/sem :</strong> 14–21 bananes (1 à 1,5 régime)</div>
+      <div class="alim-ligne">🌅 <strong>Matin :</strong> 1 avec le petit-déjeuner</div>
+      <div class="alim-ligne">💪 <strong>16h :</strong> 1 seule avant la salle — carburant direct</div>
+      <div class="alim-ligne">🥤 <strong>Shaker Whey :</strong> 1 dans le shaker — transporte les protéines dans les muscles</div>
+    </div>
+  </div>
+
+  <div class="alim" onclick="this.classList.toggle('ouvert')">
+    <div class="alim-hdr"><img class="alim-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Ipomoea_batatas_006.JPG/320px-Ipomoea_batatas_006.JPG" onerror="this.style.display='none'" alt="patate douce"><div><div class="alim-nom">🍠 Patate douce</div><div class="alim-role">Alternative au riz · récupération nocturne</div></div><span class="alim-chevron">▼</span></div>
+    <div class="alim-detail"><img class="alim-grande-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Ipomoea_batatas_006.JPG/640px-Ipomoea_batatas_006.JPG" onerror="this.style.display='none'" alt="patate douce">
+      <div class="alim-ligne">📏 <strong>Quantité/sem :</strong> 400–600g — 2–3 soirs à la place du riz</div>
+      <div class="alim-ligne">💡 <strong>Pourquoi :</strong> Libère l'énergie plus lentement que le riz · riche en vitamine A</div>
+      <div class="alim-ligne">🍳 <strong>Comment :</strong> Épluche → dés → poêle + huile d'olive + sel · 20 min</div>
+    </div>
+  </div>
+
+  <div class="sl ca">🥛 Laitiers</div>
+
+  <div class="alim" onclick="this.classList.toggle('ouvert')">
+    <div class="alim-hdr"><img class="alim-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Greek_yogurt.jpg/320px-Greek_yogurt.jpg" onerror="this.style.display='none'" alt="yaourt grec"><div><div class="alim-nom">🥣 Yaourt grec nature 10%</div><div class="alim-role">17g protéines/100g · collation 10h30</div></div><span class="alim-chevron">▼</span></div>
+    <div class="alim-detail"><img class="alim-grande-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Greek_yogurt.jpg/640px-Greek_yogurt.jpg" onerror="this.style.display='none'" alt="yaourt grec">
+      <div class="alim-ligne">📏 <strong>Quantité/sem :</strong> 7 pots — 1 par jour à 10h30 avec amandes</div>
+      <div class="alim-ligne">💡 <strong>Pourquoi :</strong> Tient jusqu'au déjeuner · le gras ralentit la digestion</div>
+      <div class="alim-ligne">⚠️ <strong>Important :</strong> Nature uniquement — jamais aromatisé ni sucré</div>
+    </div>
+  </div>
+
+  <div class="alim" onclick="this.classList.toggle('ouvert')">
+    <div class="alim-hdr"><img class="alim-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Quark_p%C3%A4ckchen.jpg/320px-Quark_p%C3%A4ckchen.jpg" onerror="this.style.display='none'" alt="fromage blanc"><div><div class="alim-nom">🧀 Fromage blanc nature</div><div class="alim-role">Nourrit tes muscles toute la nuit</div></div><span class="alim-chevron">▼</span></div>
+    <div class="alim-detail"><img class="alim-grande-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Quark_p%C3%A4ckchen.jpg/640px-Quark_p%C3%A4ckchen.jpg" onerror="this.style.display='none'" alt="fromage blanc">
+      <div class="alim-ligne">📏 <strong>Quantité/sem :</strong> 7 pots 200g — 1 chaque soir avant de dormir</div>
+      <div class="alim-ligne">💡 <strong>Pourquoi :</strong> La caséine se digère en 6–8h · nourrit tes muscles pendant que tu dors</div>
+      <div class="alim-ligne">🍳 <strong>Comment :</strong> Ouvre le pot · mange à la cuillère · c'est tout</div>
+    </div>
+  </div>
+
+  <div class="alim" onclick="this.classList.toggle('ouvert')">
+    <div class="alim-hdr"><img class="alim-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Milk_glass.jpg/320px-Milk_glass.jpg" onerror="this.style.display='none'" alt="lait"><div><div class="alim-nom">🥛 Lait demi-écrémé</div><div class="alim-role">Flocons le matin + shaker Whey après séance</div></div><span class="alim-chevron">▼</span></div>
+    <div class="alim-detail"><img class="alim-grande-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Milk_glass.jpg/640px-Milk_glass.jpg" onerror="this.style.display='none'" alt="lait">
+      <div class="alim-ligne">📏 <strong>Quantité/sem :</strong> 3,5L — 2 briques 2L</div>
+      <div class="alim-ligne">💡 <strong>Pourquoi :</strong> Protéines supplémentaires + calcium qui renforce les os sous les charges</div>
+    </div>
+  </div>
+
+  <div class="sl ca">🥜 Graisses saines</div>
+
+  <div class="alim" onclick="this.classList.toggle('ouvert')">
+    <div class="alim-hdr"><img class="alim-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Olive_oil_from_Oneglia.jpg/320px-Olive_oil_from_Oneglia.jpg" onerror="this.style.display='none'" alt="huile olive"><div><div class="alim-nom">🫒 Huile d'olive vierge extra</div><div class="alim-role">Anti-inflammatoire · testostérone</div></div><span class="alim-chevron">▼</span></div>
+    <div class="alim-detail"><img class="alim-grande-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Olive_oil_from_Oneglia.jpg/640px-Olive_oil_from_Oneglia.jpg" onerror="this.style.display='none'" alt="huile olive">
+      <div class="alim-ligne">📏 <strong>Quantité :</strong> 1 bouteille 75cl par mois</div>
+      <div class="alim-ligne">💡 <strong>Pourquoi :</strong> Réduit l'inflammation musculaire · aide à produire de la testostérone</div>
+      <div class="alim-ligne">🍳 <strong>Où :</strong> Poêle pour œufs · poulet · saumon · légumes · patate douce</div>
+    </div>
+  </div>
+
+  <div class="alim" onclick="this.classList.toggle('ouvert')">
+    <div class="alim-hdr"><img class="alim-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Almonds.jpg/320px-Almonds.jpg" onerror="this.style.display='none'" alt="amandes"><div><div class="alim-nom">🥜 Amandes + Noix</div><div class="alim-role">Collation · vitamine E · Oméga-3</div></div><span class="alim-chevron">▼</span></div>
+    <div class="alim-detail"><img class="alim-grande-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Almonds.jpg/640px-Almonds.jpg" onerror="this.style.display='none'" alt="amandes">
+      <div class="alim-ligne">📏 <strong>Quantité/sem :</strong> 210g — 1 poignée (30g) à 10h30 avec yaourt</div>
+      <div class="alim-ligne">💡 <strong>Pourquoi :</strong> Protègent les muscles de l'oxydation après l'effort</div>
+      <div class="alim-ligne">⚠️ <strong>Important :</strong> Nature uniquement — pas salées, pas sucrées</div>
+    </div>
+  </div>
+
+  <div class="sl ca">💊 Suppléments</div>
+
+  <div class="alim" onclick="this.classList.toggle('ouvert')">
+    <div class="alim-hdr"><img class="alim-img" src="https://static.prozis.com/pub/media/catalog/product/p/r/prozis-100-whey-protein-1-kg_1.jpg" onerror="this.style.display='none'" alt="whey"><div><div class="alim-nom">🥤 Whey Prozis (1kg · Café Caramel)</div><div class="alim-role">APRÈS séance uniquement · lait + banane</div></div><span class="alim-chevron">▼</span></div>
+    <div class="alim-detail">
+      <div style="background:var(--blu-l);border-radius:10px;padding:12px;margin:10px 0;border:1px solid var(--blu-b);">
+        <div style="font-size:12px;font-weight:700;color:var(--blu);margin-bottom:7px;">📋 Recette exacte</div>
+        <div style="font-size:13px;color:#374151;">30g poudre Whey + 300ml lait + 1 banane · dans le shaker</div>
+      </div>
+      <div class="alim-ligne">⏱️ <strong>Quand :</strong> Dans les 30 min après la séance — jours de séance uniquement (Lun · Mar · Jeu · Ven)</div>
+      <div class="alim-ligne">💡 <strong>La banane :</strong> Son sucre transporte les protéines directement dans les muscles</div>
+      <div class="alim-ligne">❌ <strong>Jamais :</strong> Pas avant · pas pendant · APRÈS seulement</div>
+      <div class="tip trd" style="margin-top:8px;">🎯 Si tu rates ce shaker, tu perds une grande partie du bénéfice de ta séance.</div>
+    </div>
+  </div>
+
+  <div class="alim" onclick="this.classList.toggle('ouvert')">
+    <div class="alim-hdr"><div class="alim-img" style="display:flex;align-items:center;justify-content:center;font-size:26px;background:var(--grn-l);border:1px solid var(--grn-b);">💪</div><div><div class="alim-nom">💧 Créatine Monohydrate (600g · Mangue-Pêche)</div><div class="alim-role">TOUS les jours · bouteille Cristaline 50cl</div></div><span class="alim-chevron">▼</span></div>
+    <div class="alim-detail">
+      <div class="tip tok" style="margin-bottom:10px;">✅ 100% sain · pas du dopage · le supplément le plus étudié au monde · ton corps en produit naturellement</div>
+
+      <div style="display:grid;gap:8px;margin-bottom:12px;">
+        <div style="background:var(--grn-l);border-radius:8px;padding:11px 13px;border:1px solid var(--grn-b);">
+          <div style="font-size:12px;font-weight:700;color:var(--grn);margin-bottom:5px;">💪 Jours de séance — Lun · Mar · Jeu · Ven</div>
+          <div style="font-size:13px;color:#374151;">5g dans ta bouteille Cristaline 50cl · après la séance · en même temps que ton shaker Whey</div>
+        </div>
+        <div style="background:var(--grn-l);border-radius:8px;padding:11px 13px;border:1px solid var(--grn-b);">
+          <div style="font-size:12px;font-weight:700;color:var(--grn);margin-bottom:5px;">😴 Jours sans séance — Mer · Sam · Dim</div>
+          <div style="font-size:13px;color:#374151;">5g dans ta bouteille Cristaline 50cl · le matin au réveil</div>
+        </div>
+      </div>
+
+      <div class="alim-ligne">📏 <strong>Quantité :</strong> 5g par jour — une petite cuillère à café</div>
+      <div class="alim-ligne">💡 <strong>Ce que ça fait :</strong> Plus d'énergie dans les muscles · tu soulèves plus lourd · 1–2 reps de plus par série</div>
+      <div class="alim-ligne">⚠️ <strong>Whey ≠ Créatine :</strong> Whey = avec le lait · Créatine = avec l'eau · deux boissons séparées</div>
+      <div class="tip ti" style="margin-top:8px;">💡 Pas besoin de "phase de charge" — 5g par jour dès le premier jour, c'est tout.</div>
+    </div>
+  </div>
+
+  <div class="alim" onclick="this.classList.toggle('ouvert')">
+    <div class="alim-hdr"><div class="alim-img" style="display:flex;align-items:center;justify-content:center;font-size:26px;background:var(--amb-l);border:1px solid var(--amb-b);">⚡</div><div><div class="alim-nom">⚡ Boisson Pre-workout</div><div class="alim-role">Boost avant la séance · énergie + force</div></div><span class="alim-chevron">▼</span></div>
+    <div class="alim-detail">
+      <div class="alim-ligne">🏆 <strong>Option 1 — Café noir (gratuit)</strong> · 1 café serré sans sucre · 20 min avant la séance</div>
+      <div class="alim-ligne">💊 <strong>Option 2 — Prozis Pre-workout</strong> · 1 dose dans 300ml eau froide · 20 min avant</div>
+      <div class="alim-ligne">🍌 <strong>Option 3 — Banane + eau</strong> · si tu veux rester 100% naturel</div>
+      <div class="tip tw" style="margin-top:8px;">⚠️ Séances à 20h — évite la caféine si tu as du mal à dormir ensuite</div>
+    </div>
+  </div>
+
+  <div class="sl cr">🚫 Ne mange JAMAIS ça</div>
+  <div class="nbox">
+    <div class="nlist">Sodas · Jus de fruits en bouteille · Biscuits · Chips · Viennoiseries · Céréales sucrées · Plats préparés · Sauces en bouteille · Bonbons · <strong>Alcool</strong> (réduit la testostérone de 30%)</div>
+  </div>
+</div>
+
+<!-- ════════════════ COURSES ════════════════ -->
+<div id="courses" class="sec">
+  <div class="pg-title">MES COURSES</div>
+  <div class="pg-sub">Chaque produit · photo · meilleur prix en Belgique</div>
+
+  <!-- LISTE COURSES SEMAINE -->
+  <div class="sl ca">🛒 Ta liste exacte chaque semaine</div>
+  <div class="card la" style="padding:0;overflow:hidden;">
+    <div style="background:var(--acc-l);padding:9px 14px;border-bottom:1px solid var(--acc-b);">
+      <div style="font-size:11px;font-weight:700;color:var(--acc);text-transform:uppercase;letter-spacing:1px;">À acheter chaque semaine sans exception</div>
+    </div>
+    <div style="display:grid;gap:0;">
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:9px 14px;border-bottom:1px solid #f3f4f6;">
+        <div style="font-size:13px;font-weight:600;color:var(--txt);">🥚 Œufs frais</div>
+        <div style="font-size:13px;font-weight:800;color:var(--acc);">2 boîtes de 18</div>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:9px 14px;background:var(--bg);border-bottom:1px solid #f3f4f6;">
+        <div style="font-size:13px;font-weight:600;color:var(--txt);">🍗 Filet de poulet frais</div>
+        <div style="font-size:13px;font-weight:800;color:var(--acc);">1,5 kg minimum</div>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:9px 14px;border-bottom:1px solid #f3f4f6;">
+        <div style="font-size:13px;font-weight:600;color:var(--txt);">🐟 Thon en conserve (naturel)</div>
+        <div style="font-size:13px;font-weight:800;color:var(--acc);">4 boîtes 130g</div>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:9px 14px;background:var(--bg);border-bottom:1px solid #f3f4f6;">
+        <div style="font-size:13px;font-weight:600;color:var(--txt);">🐠 Filet de saumon frais</div>
+        <div style="font-size:13px;font-weight:800;color:var(--acc);">500g (pas fumé !)</div>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:9px 14px;border-bottom:1px solid #f3f4f6;">
+        <div style="font-size:13px;font-weight:600;color:var(--txt);">🍚 Riz long grain</div>
+        <div style="font-size:13px;font-weight:800;color:var(--acc);">1 paquet 1kg</div>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:9px 14px;background:var(--bg);border-bottom:1px solid #f3f4f6;">
+        <div style="font-size:13px;font-weight:600;color:var(--txt);">🌾 Flocons d'avoine classiques</div>
+        <div style="font-size:13px;font-weight:800;color:var(--acc);">1 paquet 500g</div>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:9px 14px;border-bottom:1px solid #f3f4f6;">
+        <div style="font-size:13px;font-weight:600;color:var(--txt);">🍌 Bananes</div>
+        <div style="font-size:13px;font-weight:800;color:var(--acc);">14 à 21 bananes</div>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:9px 14px;background:var(--bg);border-bottom:1px solid #f3f4f6;">
+        <div style="font-size:13px;font-weight:600;color:var(--txt);">🥣 Yaourt grec nature 10%</div>
+        <div style="font-size:13px;font-weight:800;color:var(--acc);">7 pots</div>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:9px 14px;border-bottom:1px solid #f3f4f6;">
+        <div style="font-size:13px;font-weight:600;color:var(--txt);">🧀 Fromage blanc nature</div>
+        <div style="font-size:13px;font-weight:800;color:var(--acc);">7 pots 200g</div>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:9px 14px;background:var(--bg);border-bottom:1px solid #f3f4f6;">
+        <div style="font-size:13px;font-weight:600;color:var(--txt);">🥛 Lait demi-écrémé</div>
+        <div style="font-size:13px;font-weight:800;color:var(--acc);">2 bouteilles 2L</div>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:9px 14px;border-bottom:1px solid #f3f4f6;">
+        <div style="font-size:13px;font-weight:600;color:var(--txt);">💧 Cristaline 50cl</div>
+        <div style="font-size:13px;font-weight:800;color:var(--acc);">1 pack de 6 min.</div>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:9px 14px;background:var(--bg);">
+        <div style="font-size:13px;font-weight:600;color:var(--txt);">🥬 Légumes frais (libre)</div>
+        <div style="font-size:13px;font-weight:800;color:var(--acc);">À volonté</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOUTES LES 2 SEMAINES -->
+  <div class="sl cm">📅 Toutes les 2 semaines seulement</div>
+  <div class="card lm" style="padding:0;overflow:hidden;">
+    <div style="display:grid;gap:0;">
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:9px 14px;border-bottom:1px solid #f3f4f6;">
+        <div style="font-size:13px;font-weight:600;color:var(--txt);">🥜 Amandes nature</div>
+        <div style="font-size:13px;font-weight:800;color:var(--amb);">1 sachet 200g</div>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:9px 14px;background:var(--bg);">
+        <div style="font-size:13px;font-weight:600;color:var(--txt);">🫒 Huile d'olive vierge extra</div>
+        <div style="font-size:13px;font-weight:800;color:var(--amb);">1 bouteille 75cl/mois</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROZIS UNE FOIS -->
+  <div class="sl cg">💊 Commande Prozis — 1 seule fois pour les 3 mois</div>
+  <div class="card lg" style="padding:0;overflow:hidden;">
+    <div style="display:grid;gap:0;">
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:9px 14px;border-bottom:1px solid #f3f4f6;">
+        <div><div style="font-size:13px;font-weight:600;color:var(--txt);">🥤 Prozis Whey Protéine 1kg · Café Caramel</div><div style="font-size:11px;color:var(--mut);margin-top:2px;">1 paquet = ~8 semaines</div></div>
+        <div style="font-size:13px;font-weight:800;color:var(--grn);">2 paquets</div>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:9px 14px;background:var(--bg);">
+        <div><div style="font-size:13px;font-weight:600;color:var(--txt);">💧 Prozis Créatine 600g · Mangue-Pêche</div><div style="font-size:11px;color:var(--mut);margin-top:2px;">600g = 4 mois (5g/jour) · suffisant pour tout le programme</div></div>
+        <div style="font-size:13px;font-weight:800;color:var(--grn);">1 paquet</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tip tok" style="margin-bottom:20px;">💡 <strong>Stratégie :</strong> Prozis.com en une commande · Aldi ou Lidl pour tout le reste chaque semaine · Delhaize uniquement si tu n'as pas le temps d'aller ailleurs</div>
+
+  <div style="height:1px;background:var(--bdr);margin-bottom:20px;"></div>
+    <div style="font-size:12px;font-weight:700;color:var(--acc);text-transform:uppercase;letter-spacing:1px;margin-bottom:9px;">🏆 Où faire tes courses</div>
+    <div style="display:grid;gap:6px;font-size:13px;">
+      <div style="display:flex;gap:8px;align-items:center;background:var(--grn-l);border-radius:8px;padding:8px 11px;border:1px solid var(--grn-b);"><span style="font-size:15px;">🥇</span><div><strong style="color:var(--grn);">Aldi ou Lidl</strong> — le moins cher sur tout · marques propres top qualité</div></div>
+      <div style="display:flex;gap:8px;align-items:center;background:var(--bg);border-radius:8px;padding:8px 11px;border:1px solid var(--bdr);"><span style="font-size:15px;">🥈</span><div><strong>Colruyt</strong> — garantit le meilleur prix · si tu veux un seul magasin</div></div>
+      <div style="display:flex;gap:8px;align-items:center;background:var(--amb-l);border-radius:8px;padding:8px 11px;border:1px solid var(--amb-b);"><span style="font-size:15px;">🥉</span><div><strong>Delhaize</strong> — pratique à Molenbeek · mais 20–30% plus cher</div></div>
+      <div style="display:flex;gap:8px;align-items:center;background:var(--red-l);border-radius:8px;padding:8px 11px;border:1px solid var(--red-b);"><span style="font-size:15px;">❌</span><div><strong style="color:var(--red);">Carrefour / Spar</strong> — les plus chers · évite</div></div>
+    </div>
+  </div>
+
+  <div class="sl ca">🥚 Œufs & Protéines</div>
+
+  <div class="crs">
+    <div class="crs-top"><img class="crs-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Eggs_together.jpg/320px-Eggs_together.jpg" onerror="this.textContent='🥚'" alt="oeufs"><div><div class="crs-nom">🥚 Œufs frais — boîte de 18</div><div class="crs-qte">2 boîtes/semaine · 4 œufs chaque matin</div></div></div>
+    <div class="crs-prix">
+      <div class="cp2 moins"><span class="shop">Aldi/Lidl</span><span class="montant">~2,49€</span><span class="unite">boîte 18</span></div>
+      <div class="cp2 moyen"><span class="shop">Colruyt</span><span class="montant">~2,59€</span><span class="unite">boîte 18</span></div>
+      <div class="cp2 cher"><span class="shop">Delhaize</span><span class="montant">~2,99€</span><span class="unite">boîte 18</span></div>
+    </div>
+  </div>
+
+  <div class="crs">
+    <div class="crs-top"><img class="crs-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Single_chicken_breast.jpg/320px-Single_chicken_breast.jpg" onerror="this.textContent='🍗'" alt="poulet"><div><div class="crs-nom">🍗 Filet de poulet</div><div class="crs-qte">1,5 kg/semaine · 200g midi + 200g soir</div></div></div>
+    <div class="crs-prix">
+      <div class="cp2 moins"><span class="shop">Aldi/Lidl</span><span class="montant">~6,49€</span><span class="unite">1kg surgelé</span></div>
+      <div class="cp2 moyen"><span class="shop">Colruyt</span><span class="montant">~7,99€</span><span class="unite">1kg frais</span></div>
+      <div class="cp2 cher"><span class="shop">Delhaize</span><span class="montant">~9,49€</span><span class="unite">1kg frais</span></div>
+    </div>
+  </div>
+
+  <div class="crs">
+    <div class="crs-top"><img class="crs-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Canned_tuna_open.jpg/320px-Canned_tuna_open.jpg" onerror="this.textContent='🐟'" alt="thon"><div><div class="crs-nom">🐟 Thon en conserve (naturel)</div><div class="crs-qte">4 boîtes/semaine · boîtes 120–150g</div></div></div>
+    <div class="crs-prix">
+      <div class="cp2 moins"><span class="shop">Aldi/Lidl</span><span class="montant">~0,75€</span><span class="unite">boîte 130g</span></div>
+      <div class="cp2 moyen"><span class="shop">Colruyt</span><span class="montant">~0,89€</span><span class="unite">boîte 130g</span></div>
+      <div class="cp2 cher"><span class="shop">Delhaize</span><span class="montant">~1,09€</span><span class="unite">boîte 130g</span></div>
+    </div>
+  </div>
+
+  <div class="crs">
+    <div class="crs-top"><img class="crs-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/RedSalmon.jpg/320px-RedSalmon.jpg" onerror="this.textContent='🐠'" alt="saumon"><div><div class="crs-nom">🐠 Filet de saumon</div><div class="crs-qte">500g/semaine · 2–3 repas</div></div></div>
+    <div class="crs-prix">
+      <div class="cp2 moins"><span class="shop">Aldi/Lidl</span><span class="montant">~5,99€</span><span class="unite">500g</span></div>
+      <div class="cp2 moyen"><span class="shop">Colruyt</span><span class="montant">~6,99€</span><span class="unite">500g</span></div>
+      <div class="cp2 cher"><span class="shop">Delhaize</span><span class="montant">~8,99€</span><span class="unite">500g</span></div>
+    </div>
+  </div>
+
+  <div class="sl ca">🌾 Féculents & Glucides</div>
+
+  <div class="crs">
+    <div class="crs-top"><img class="crs-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Uncooked_white_rice.jpg/320px-Uncooked_white_rice.jpg" onerror="this.textContent='🍚'" alt="riz"><div><div class="crs-nom">🍚 Riz long grain</div><div class="crs-qte">1 kg/semaine</div></div></div>
+    <div class="crs-prix">
+      <div class="cp2 moins"><span class="shop">Aldi/Lidl</span><span class="montant">~0,79€</span><span class="unite">1kg</span></div>
+      <div class="cp2 moyen"><span class="shop">Colruyt</span><span class="montant">~0,89€</span><span class="unite">1kg</span></div>
+      <div class="cp2 cher"><span class="shop">Delhaize</span><span class="montant">~1,19€</span><span class="unite">1kg</span></div>
+    </div>
+  </div>
+
+  <div class="crs">
+    <div class="crs-top"><img class="crs-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rolled_oats.jpg/320px-Rolled_oats.jpg" onerror="this.textContent='🌾'" alt="flocons"><div><div class="crs-nom">🌾 Flocons d'avoine classiques</div><div class="crs-qte">1 paquet 500g/semaine · 80g chaque matin</div></div></div>
+    <div class="crs-prix">
+      <div class="cp2 moins"><span class="shop">Colruyt Every.</span><span class="montant">~0,99€</span><span class="unite">500g</span></div>
+      <div class="cp2 moyen"><span class="shop">Aldi/Lidl</span><span class="montant">~1,09€</span><span class="unite">500g</span></div>
+      <div class="cp2 cher"><span class="shop">Delhaize</span><span class="montant">~1,49€</span><span class="unite">500g</span></div>
+    </div>
+  </div>
+
+  <div class="crs">
+    <div class="crs-top"><img class="crs-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Bananas_white_background_DS.jpg/320px-Bananas_white_background_DS.jpg" onerror="this.textContent='🍌'" alt="bananes"><div><div class="crs-nom">🍌 Bananes</div><div class="crs-qte">1 à 1,5 régime/semaine · 14–21 bananes</div></div></div>
+    <div class="crs-prix">
+      <div class="cp2 moins"><span class="shop">Aldi/Lidl</span><span class="montant">~1,09€</span><span class="unite">par kg</span></div>
+      <div class="cp2 moyen"><span class="shop">Colruyt</span><span class="montant">~1,19€</span><span class="unite">par kg</span></div>
+      <div class="cp2 cher"><span class="shop">Delhaize</span><span class="montant">~1,49€</span><span class="unite">par kg</span></div>
+    </div>
+  </div>
+
+  <div class="sl ca">🥛 Laitiers</div>
+
+  <div class="crs">
+    <div class="crs-top"><img class="crs-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Greek_yogurt.jpg/320px-Greek_yogurt.jpg" onerror="this.textContent='🥣'" alt="yaourt grec"><div><div class="crs-nom">🥣 Yaourt grec nature 10%</div><div class="crs-qte">7 pots/semaine · 1 par jour à 10h30</div></div></div>
+    <div class="crs-prix">
+      <div class="cp2 moins"><span class="shop">Aldi/Lidl</span><span class="montant">~0,49€</span><span class="unite">pot 150g</span></div>
+      <div class="cp2 moyen"><span class="shop">Colruyt</span><span class="montant">~0,59€</span><span class="unite">pot 150g</span></div>
+      <div class="cp2 cher"><span class="shop">Delhaize</span><span class="montant">~0,79€</span><span class="unite">pot 150g</span></div>
+    </div>
+  </div>
+
+  <div class="crs">
+    <div class="crs-top"><img class="crs-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Quark_p%C3%A4ckchen.jpg/320px-Quark_p%C3%A4ckchen.jpg" onerror="this.textContent='🧀'" alt="fromage blanc"><div><div class="crs-nom">🧀 Fromage blanc nature</div><div class="crs-qte">7 pots 200g/semaine · 1 chaque soir</div></div></div>
+    <div class="crs-prix">
+      <div class="cp2 moins"><span class="shop">Aldi</span><span class="montant">~0,55€</span><span class="unite">pot 200g</span></div>
+      <div class="cp2 moyen"><span class="shop">Colruyt</span><span class="montant">~0,65€</span><span class="unite">pot 200g</span></div>
+      <div class="cp2 cher"><span class="shop">Delhaize</span><span class="montant">~0,89€</span><span class="unite">pot 200g</span></div>
+    </div>
+  </div>
+
+  <div class="crs">
+    <div class="crs-top"><img class="crs-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Milk_glass.jpg/320px-Milk_glass.jpg" onerror="this.textContent='🥛'" alt="lait"><div><div class="crs-nom">🥛 Lait demi-écrémé</div><div class="crs-qte">3,5L/semaine · 2 briques 2L</div></div></div>
+    <div class="crs-prix">
+      <div class="cp2 moins"><span class="shop">Colruyt</span><span class="montant">~0,72€</span><span class="unite">par litre</span></div>
+      <div class="cp2 moyen"><span class="shop">Aldi/Lidl</span><span class="montant">~0,79€</span><span class="unite">par litre</span></div>
+      <div class="cp2 cher"><span class="shop">Delhaize</span><span class="montant">~0,99€</span><span class="unite">par litre</span></div>
+    </div>
+  </div>
+
+  <div class="sl ca">🥜 Graisses & Divers</div>
+
+  <div class="crs">
+    <div class="crs-top"><img class="crs-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Olive_oil_from_Oneglia.jpg/320px-Olive_oil_from_Oneglia.jpg" onerror="this.textContent='🫒'" alt="huile olive"><div><div class="crs-nom">🫒 Huile d'olive vierge extra</div><div class="crs-qte">1 bouteille 75cl par mois</div></div></div>
+    <div class="crs-prix">
+      <div class="cp2 moins"><span class="shop">Aldi/Lidl</span><span class="montant">~3,49€</span><span class="unite">75cl</span></div>
+      <div class="cp2 moyen"><span class="shop">Colruyt</span><span class="montant">~3,79€</span><span class="unite">75cl</span></div>
+      <div class="cp2 cher"><span class="shop">Delhaize</span><span class="montant">~4,99€</span><span class="unite">75cl</span></div>
+    </div>
+  </div>
+
+  <div class="crs">
+    <div class="crs-top"><img class="crs-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Almonds.jpg/320px-Almonds.jpg" onerror="this.textContent='🥜'" alt="amandes"><div><div class="crs-nom">🥜 Amandes nature</div><div class="crs-qte">1 sachet 200g toutes les 2 semaines</div></div></div>
+    <div class="crs-prix">
+      <div class="cp2 moins"><span class="shop">Aldi/Lidl</span><span class="montant">~1,49€</span><span class="unite">200g</span></div>
+      <div class="cp2 moyen"><span class="shop">Colruyt</span><span class="montant">~1,79€</span><span class="unite">200g</span></div>
+      <div class="cp2 cher"><span class="shop">Delhaize</span><span class="montant">~2,49€</span><span class="unite">200g</span></div>
+    </div>
+  </div>
+
+  <div class="sl ca">💊 Suppléments</div>
+
+  <div class="crs">
+    <div class="crs-top"><img class="crs-img" src="https://static.prozis.com/pub/media/catalog/product/p/r/prozis-100-whey-protein-1-kg_1.jpg" onerror="this.textContent='🥤'" alt="whey"><div><div class="crs-nom">🥤 Prozis Whey Protéine 1kg · Café Caramel</div><div class="crs-qte">1 paquet dure ~8 semaines</div></div></div>
+    <div class="crs-prix">
+      <div class="cp2 moins"><span class="shop">Prozis.com</span><span class="montant">~18–22€</span><span class="unite">1kg</span></div>
+      <div class="cp2 moyen"><span class="shop">MyProtein</span><span class="montant">~20–25€</span><span class="unite">1kg</span></div>
+      <div class="cp2 cher"><span class="shop">Salle/GNC</span><span class="montant">~35–45€</span><span class="unite">1kg</span></div>
+    </div>
+    <a class="crs-lien" href="https://www.prozis.com/be/fr/prozis/100-real-whey-protein-1000-g" target="_blank">🛒 Commander sur Prozis.com</a>
+  </div>
+
+  <div class="crs">
+    <div class="crs-top"><div class="crs-img" style="display:flex;align-items:center;justify-content:center;font-size:26px;background:var(--grn-l);">💪</div><div><div class="crs-nom">💧 Prozis Créatine Monohydrate 600g · Mangue-Pêche</div><div class="crs-qte">600g dure ~4 mois (5g/jour)</div></div></div>
+    <div class="crs-prix">
+      <div class="cp2 moins"><span class="shop">Prozis.com</span><span class="montant">~12–15€</span><span class="unite">600g</span></div>
+      <div class="cp2 moyen"><span class="shop">MyProtein</span><span class="montant">~14–18€</span><span class="unite">600g</span></div>
+      <div class="cp2 cher"><span class="shop">Salle/GNC</span><span class="montant">~25–35€</span><span class="unite">600g</span></div>
+    </div>
+    <a class="crs-lien" href="https://www.prozis.com/be/fr/prozis/creatine-monohydratee-600-g" target="_blank">🛒 Commander sur Prozis.com</a>
+  </div>
+
+  <div class="nbox">
+    <div class="ntit">🚫 N'achète JAMAIS ça</div>
+    <div class="nlist">Sodas · Jus de fruits · Biscuits · Chips · Viennoiseries · Céréales sucrées · Plats préparés · Bonbons · <strong>Alcool</strong> (réduit la testostérone de 30%)</div>
+  </div>
+
+  <div style="font-size:11px;color:var(--mut);text-align:center;margin-top:14px;">⚠️ Prix estimés 2025–2026 · varient selon les semaines et promotions</div>
+</div>
+
+<script>
+// NAV
+function show(id,el){
+  document.querySelectorAll('.sec').forEach(s=>s.classList.remove('on'));
+  document.querySelectorAll('.ntab').forEach(t=>t.classList.remove('on'));
+  document.getElementById(id).classList.add('on');
+  el.classList.add('on');
+  window.scrollTo(0,0);
+}
+// SEMAINE
+function showDay(id,el){
+  document.querySelectorAll('.dc').forEach(d=>d.classList.remove('on'));
+  document.querySelectorAll('.db').forEach(b=>b.classList.remove('on'));
+  document.getElementById(id).classList.add('on');
+  el.classList.add('on');
+}
+// JOURNÉE
+function showJour(id,el,t){
+  document.querySelectorAll('.jc').forEach(j=>j.classList.remove('on'));
+  document.querySelectorAll('.jb').forEach(b=>b.classList.remove('on'));
+  document.getElementById(id).classList.add('on');
+  el.classList.add('on');
+}
+// EXERCICES
+function showExo(id,el){
+  document.querySelectorAll('.ec').forEach(e=>e.classList.remove('on'));
+  document.querySelectorAll('.eb').forEach(b=>b.classList.remove('on'));
+  document.getElementById(id).classList.add('on');
+  el.classList.add('on');
+}
+// 3 MOIS
+function showM(id,idx){
+  document.querySelectorAll('.mc').forEach(m=>m.classList.remove('on'));
+  document.querySelectorAll('.mbtn').forEach(b=>b.classList.remove('on1','on2','on3'));
+  document.getElementById(id).classList.add('on');
+  const cls=['on1','on2','on3'];
+  document.querySelectorAll('.mbtn')[idx].classList.add(cls[idx]);
+}
+// TIMER
+let ti=null,tot=90,left=90,run=false;
+function fmt(s){return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}
+function tupd(){
+  const n=document.getElementById('tnum'),b=document.getElementById('tbar'),l=document.getElementById('tlbl');
+  n.textContent=fmt(left);
+  b.style.width=(left/tot*100)+'%';
+  if(left===0){n.className='tnum done';b.style.background='var(--red)';l.textContent='⚡ C\'est parti — série suivante!';run=false;clearInterval(ti);document.getElementById('tbtn').textContent='▶ Démarrer';}
+  else if(run){n.className='tnum go';b.style.background='var(--grn)';l.textContent='⏱️ Reste '+left+' secondes...';}
+  else{n.className='tnum';b.style.background='linear-gradient(90deg,var(--acc),#818cf8)';}
+}
+function tgo(){
+  if(left===0){treset();return;}
+  if(run){clearInterval(ti);run=false;document.getElementById('tbtn').textContent='▶ Reprendre';}
+  else{run=true;document.getElementById('tbtn').textContent='⏸ Pause';ti=setInterval(()=>{left--;tupd();if(left<=0)clearInterval(ti);},1000);}
+  tupd();
+}
+function treset(){clearInterval(ti);run=false;left=tot;document.getElementById('tbtn').textContent='▶ Démarrer';document.getElementById('tlbl').textContent='Prêt · Lance après ta série';tupd();}
+function tset(s){tot=s;treset();}
+</script>
+</body>
+</html>
